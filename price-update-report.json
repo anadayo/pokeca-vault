@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "total": 500,
   "successfulCards": 500,
-  "changedCards": 5,
+  "changedCards": 3,
   "failedCards": 0,
   "report": [
     {
@@ -373,12 +373,12 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 9500,
+        "nowPrice": 11000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar110078m7-9548420.webp?v=1795819110"
       },
       "after": {
-        "nowPrice": 11000,
+        "nowPrice": 12000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar110078m7-9548420.webp?v=1795819110"
       }
@@ -874,10 +874,10 @@
       "name": "メガガブリアスZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4500,
+        "nowPrice": 5500,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar111078m7-4222818.webp?v=1795819110"
       },
@@ -1093,12 +1093,12 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 3300,
+        "nowPrice": 3400,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar112078m7-4448984.webp?v=1795819110"
       },
       "after": {
-        "nowPrice": 3400,
+        "nowPrice": 3800,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar112078m7-4448984.webp?v=1795819110"
       }
@@ -1453,12 +1453,12 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 2200,
+        "nowPrice": 2500,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar113078m7-1327356.webp?v=1795819110"
       },
       "after": {
-        "nowPrice": 2500,
+        "nowPrice": 2700,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar113078m7-1327356.webp?v=1795819110"
       }
@@ -2242,10 +2242,10 @@
       "name": "メガルカリオZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 45000,
+        "nowPrice": 46000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexmur114078m7-1969768.webp?v=1795819110"
       },

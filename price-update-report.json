@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "total": 500,
   "successfulCards": 500,
-  "changedCards": 5,
+  "changedCards": 3,
   "failedCards": 0,
   "report": [
     {
@@ -334,7 +334,7 @@
       "name": "リザードンVSTAR",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 12000,
@@ -343,7 +343,7 @@
       },
       "after": {
         "nowPrice": 12000,
-        "buyPrice": 9000,
+        "buyPrice": 9500,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
       }
     },
@@ -352,7 +352,7 @@
       "name": "ミュウツーVSTAR",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 12000,
@@ -361,7 +361,7 @@
       },
       "after": {
         "nowPrice": 12000,
-        "buyPrice": 9000,
+        "buyPrice": 9500,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar221172s12a-2-2992610.jpg?v=1784197273"
       }
     },
@@ -766,10 +766,10 @@
       "name": "ダークライVSTAR",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4700,
+        "nowPrice": 5000,
         "buyPrice": 3200,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar228172s12a-2-6271852.jpg?v=1784193136"
       },
@@ -823,12 +823,12 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 4800,
+        "nowPrice": 5000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar108078m7-8240603.webp?v=1795819112"
       },
       "after": {
-        "nowPrice": 5000,
+        "nowPrice": 5300,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar108078m7-8240603.webp?v=1795819112"
       }
@@ -1864,10 +1864,10 @@
       "name": "グラジオの決戦",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 900,
+        "nowPrice": 850,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/sar116081m5-7348333.webp?v=1781503453"
       },
@@ -2242,10 +2242,10 @@
       "name": "メガルカリオZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 46000,
+        "nowPrice": 48000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexmur114078m7-1969768.webp?v=1795819110"
       },
@@ -5968,10 +5968,10 @@
       "name": "グリーンの戦略",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 50000,
+        "nowPrice": 42000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/sr193173sm12a-2-8308660.jpg?v=1784214670"
       },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "game_id": "pokemon-card-game",
-  "generated_from": "2026-12-04",
+  "generated_from": "2026-12-05",
   "products": [
     {
       "game_id": "pokemon-card-game",
@@ -1374,7 +1374,7 @@
       "rarity": "SAR",
       "variant": "SAR",
       "release_date": null,
-      "image_url": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar113078m7-1327356.webp?v=1795819110",
+      "image_url": "https://www.hareruya2.com/cdn/shop/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698",
       "product_type": "single_card",
       "language": "ja",
       "market_status": "active",
@@ -2122,7 +2122,7 @@
       "rarity": "MUR",
       "variant": "MUR",
       "release_date": null,
-      "image_url": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexmur114078m7-1969768.webp?v=1795819110",
+      "image_url": "https://www.hareruya2.com/cdn/shop/files/Lh5w13COuaVRfl1PoXIvrcRNKRZntfO0SLlkhLUo.webp?v=1796264683",
       "product_type": "single_card",
       "language": "ja",
       "market_status": "active",

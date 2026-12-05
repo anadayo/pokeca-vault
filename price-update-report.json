@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "total": 500,
   "successfulCards": 489,
-  "changedCards": 10,
+  "changedCards": 0,
   "failedCards": 11,
   "report": [
     {
@@ -280,12 +280,12 @@
       "name": "メガルカリオZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 14000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar110078m7-9548420.webp?v=1795819110"
+        "image": "https://www.hareruya2.com/cdn/shop/files/X0jYWrEO1g4YHyaoLlWumekBP8WKt2XyUqQzY6II.webp?v=1796264664"
       },
       "after": {
         "nowPrice": 14000,
@@ -586,12 +586,12 @@
       "name": "シャワーズex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 6500,
         "buyPrice": 4000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar205187sv8a-1461712.webp?v=1781516468"
+        "image": "https://www.hareruya2.com/cdn/shop/files/Z3zJYHtcoxzPPFC6HJZniPmgtTTe0esOXpbg90On.webp?v=1796364253"
       },
       "after": {
         "nowPrice": 6500,
@@ -640,10 +640,10 @@
       "name": "メガガブリアスZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 5600,
+        "nowPrice": 5500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/8Liopf1YH3a9D0ChkbSH9F9lYoHcKJkPBVMijqIo.webp?v=1796264669"
       },
@@ -784,12 +784,12 @@
       "name": "サンダースex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 4600,
         "buyPrice": 3200,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar209187sv8a-9743010.webp?v=1781516467"
+        "image": "https://www.hareruya2.com/cdn/shop/files/NQ7dH8ZUVnHDG4pB7j8rwxWhoyKWTgTsGYciG8G0.webp?v=1796364258"
       },
       "after": {
         "nowPrice": 4600,
@@ -982,10 +982,10 @@
       "name": "コルニの本気",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 3800,
+        "nowPrice": 3500,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar112078m7-4448984.webp?v=1795819110"
       },
@@ -1252,10 +1252,10 @@
       "name": "マキシの熱血",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 2800,
+        "nowPrice": 2500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
       },
@@ -1702,10 +1702,10 @@
       "name": "シンボラーex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 1400,
+        "nowPrice": 1200,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/exsar109078m7-8449583.webp?v=1795819111"
       },
@@ -2026,12 +2026,12 @@
       "name": "ギリー",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 750,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar111076m6-2-6274197.webp?v=1786944551"
+        "image": "https://www.hareruya2.com/cdn/shop/files/YkoCKgTNlchAkiBHf0zvqsumuTx6tALCfMT8uA98.webp?v=1796264953"
       },
       "after": {
         "nowPrice": 750,
@@ -2098,12 +2098,12 @@
       "name": "オーガポン かまどのめんex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 650,
         "buyPrice": 300,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar204187sv8a-2399810.webp?v=1781516468"
+        "image": "https://www.hareruya2.com/cdn/shop/files/heDKS89O9fuwB1SPPVCogu9nhHIZYSCIoN5PXayO.webp?v=1796365882"
       },
       "after": {
         "nowPrice": 650,
@@ -2350,10 +2350,10 @@
       "name": "メガルカリオZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 48000,
+        "nowPrice": 47000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/Lh5w13COuaVRfl1PoXIvrcRNKRZntfO0SLlkhLUo.webp?v=1796264683"
       },

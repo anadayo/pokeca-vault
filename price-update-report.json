@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
   "total": 500,
-  "successfulCards": 454,
-  "changedCards": 26,
-  "failedCards": 46,
+  "successfulCards": 489,
+  "changedCards": 19,
+  "failedCards": 11,
   "report": [
     {
       "id": "SV4a-347",
@@ -45,11 +45,9 @@
       "id": "SV8a-217",
       "name": "ブラッキーex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-217 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 50000,
         "buyPrice": 30000,
@@ -154,19 +152,17 @@
     {
       "id": "PKM-10218576412992",
       "name": "メガレックウザex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-10218576412992 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 24000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/exsar110076m6-2-8460187.webp?v=1786944608"
       },
       "after": {
-        "nowPrice": 24000,
+        "nowPrice": 23000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/exsar110076m6-2-8460187.webp?v=1786944608"
       }
@@ -193,11 +189,9 @@
       "id": "SV9-126",
       "name": "リーリエのピッピex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV9-126 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 20000,
         "buyPrice": 16000,
@@ -284,12 +278,10 @@
     {
       "id": "PKM-15550347673920",
       "name": "メガルカリオZex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-15550347673920 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 13000,
         "buyPrice": null,
@@ -305,11 +297,9 @@
       "id": "SV8a-212",
       "name": "ニンフィアex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-212 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 14000,
         "buyPrice": 10000,
@@ -342,12 +332,10 @@
     {
       "id": "PKM-10135645585728",
       "name": "メガダークライex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135645585728 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 12000,
         "buyPrice": null,
@@ -367,13 +355,13 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 12000,
+        "nowPrice": 11000,
         "buyPrice": 9500,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
       },
       "after": {
         "nowPrice": 11000,
-        "buyPrice": 9500,
+        "buyPrice": 9000,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
       }
     },
@@ -417,11 +405,9 @@
       "id": "SV9-125",
       "name": "ナンジャモのハラバリーex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV9-125 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 8000,
         "buyPrice": 6000,
@@ -437,11 +423,9 @@
       "id": "SV9-127",
       "name": "Nのゾロアークex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV9-127 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 8000,
         "buyPrice": 6500,
@@ -493,11 +477,9 @@
       "id": "SV8a-206",
       "name": "グレイシアex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-206 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 7400,
         "buyPrice": 5200,
@@ -513,11 +495,9 @@
       "id": "SV8a-200",
       "name": "リーフィアex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-200 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 7300,
         "buyPrice": 5000,
@@ -552,7 +532,7 @@
       "name": "リザードンV",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 6700,
@@ -561,7 +541,7 @@
       },
       "after": {
         "nowPrice": 6700,
-        "buyPrice": 4500,
+        "buyPrice": 4600,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsar211172s12a-2-9209973.jpg?v=1784197388"
       }
     },
@@ -605,11 +585,9 @@
       "id": "SV8a-205",
       "name": "シャワーズex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-205 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 6500,
         "buyPrice": 4000,
@@ -625,11 +603,9 @@
       "id": "SV8a-211",
       "name": "エーフィex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-211 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 6500,
         "buyPrice": 4800,
@@ -662,12 +638,10 @@
     {
       "id": "PKM-15550347706688",
       "name": "メガガブリアスZex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-15550347706688 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 5200,
         "buyPrice": null,
@@ -682,19 +656,17 @@
     {
       "id": "PKM-10265831473472",
       "name": "ミュウex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831473472 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 5500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/J07bZvfRr0dAyB3Rs2eU5eAjjM4eWbjKyRSJ0VUf.webp?v=1790245550"
       },
       "after": {
-        "nowPrice": 5500,
+        "nowPrice": 5000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/J07bZvfRr0dAyB3Rs2eU5eAjjM4eWbjKyRSJ0VUf.webp?v=1790245550"
       }
@@ -702,12 +674,10 @@
     {
       "id": "PKM-10265831899456",
       "name": "ピカチュウex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831899456 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 5500,
         "buyPrice": null,
@@ -723,11 +693,9 @@
       "id": "SV8a-202",
       "name": "ブースターex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-202 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 5500,
         "buyPrice": 4000,
@@ -742,19 +710,17 @@
     {
       "id": "PKM-15550346559808",
       "name": "メガアブソルZex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-15550346559808 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 5200,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar108078m7-8240603.webp?v=1795819112"
       },
       "after": {
-        "nowPrice": 5200,
+        "nowPrice": 5000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zexsar108078m7-8240603.webp?v=1795819112"
       }
@@ -785,13 +751,13 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 5000,
+        "nowPrice": 4900,
         "buyPrice": 3200,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar228172s12a-2-6271852.jpg?v=1784193136"
       },
       "after": {
         "nowPrice": 4900,
-        "buyPrice": 3200,
+        "buyPrice": 3400,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar228172s12a-2-6271852.jpg?v=1784193136"
       }
     },
@@ -817,11 +783,9 @@
       "id": "SV8a-209",
       "name": "サンダースex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-209 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 4600,
         "buyPrice": 3200,
@@ -837,11 +801,9 @@
       "id": "SV8a-223",
       "name": "イーブイex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-223 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 4500,
         "buyPrice": 2500,
@@ -856,12 +818,10 @@
     {
       "id": "PKM-10265831342400",
       "name": "ゲンガーex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831342400 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 4300,
         "buyPrice": null,
@@ -876,12 +836,10 @@
     {
       "id": "PKM-10265832587584",
       "name": "ピカチュウex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265832587584 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 4300,
         "buyPrice": null,
@@ -898,7 +856,7 @@
       "name": "スイクンV",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 4300,
@@ -907,7 +865,7 @@
       },
       "after": {
         "nowPrice": 4300,
-        "buyPrice": 3200,
+        "buyPrice": 3300,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsar215172s12a-2-2478827.jpg?v=1784197387"
       }
     },
@@ -934,7 +892,7 @@
       "name": "グレイシアVSTAR",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 4000,
@@ -943,7 +901,7 @@
       },
       "after": {
         "nowPrice": 4000,
-        "buyPrice": 2500,
+        "buyPrice": 2700,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar217172s12a-2-5261850.jpg?v=1784197387"
       }
     },
@@ -1004,12 +962,10 @@
     {
       "id": "PKM-10218576085312",
       "name": "ライコウex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10218576085312 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 3900,
         "buyPrice": null,
@@ -1024,19 +980,17 @@
     {
       "id": "PKM-15550347608384",
       "name": "コルニの本気",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-15550347608384 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 3500,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar112078m7-4448984.webp?v=1795819110"
       },
       "after": {
-        "nowPrice": 3500,
+        "nowPrice": 3000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sar112078m7-4448984.webp?v=1795819110"
       }
@@ -1063,11 +1017,9 @@
       "id": "SV9-129",
       "name": "ボーマンダex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV9-129 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 3800,
         "buyPrice": 2500,
@@ -1154,12 +1106,10 @@
     {
       "id": "PKM-10135644602688",
       "name": "モルペコex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135644602688 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 3100,
         "buyPrice": null,
@@ -1174,12 +1124,10 @@
     {
       "id": "PKM-10135644897600",
       "name": "ムク",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135644897600 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 3000,
         "buyPrice": null,
@@ -1285,11 +1233,9 @@
       "id": "SV8a-224",
       "name": "イーブイex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-224 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 3000,
         "buyPrice": 2200,
@@ -1304,19 +1250,17 @@
     {
       "id": "PKM-15550348034368",
       "name": "マキシの熱血",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-15550348034368 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 2300,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
       },
       "after": {
-        "nowPrice": 2300,
+        "nowPrice": 2000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
       }
@@ -1378,19 +1322,17 @@
     {
       "id": "PKM-10265831964992",
       "name": "ミュウツーex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831964992 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 2700,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/h7yniJDEBNz4W1Q2Bwv3o6YftzYwR0mvM1dNTVOy.webp?v=1790245542"
       },
       "after": {
-        "nowPrice": 2700,
+        "nowPrice": 2800,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/h7yniJDEBNz4W1Q2Bwv3o6YftzYwR0mvM1dNTVOy.webp?v=1790245542"
       }
@@ -1434,12 +1376,10 @@
     {
       "id": "PKM-10265831768384",
       "name": "ニンフィアex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831768384 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 2500,
         "buyPrice": null,
@@ -1455,11 +1395,9 @@
       "id": "SV9-128",
       "name": "ホップのザシアンex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV9-128 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 2500,
         "buyPrice": 2000,
@@ -1510,19 +1448,17 @@
     {
       "id": "PKM-10265831244096",
       "name": "ジラーチex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831244096 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 2200,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/uM3mloYrualaX4hwQ9fmkhilvVAlZtUE8DT3soV0.webp?v=1790245560"
       },
       "after": {
-        "nowPrice": 2200,
+        "nowPrice": 2000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/uM3mloYrualaX4hwQ9fmkhilvVAlZtUE8DT3soV0.webp?v=1790245560"
       }
@@ -1531,11 +1467,9 @@
       "id": "SV8a-218",
       "name": "トドロクツキex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-218 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 2200,
         "buyPrice": 1600,
@@ -1570,10 +1504,10 @@
       "name": "ネオラントV",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 2000,
+        "nowPrice": 1900,
         "buyPrice": 1300,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsar216172s12a-2-4738272.jpg?v=1784197387"
       },
@@ -1605,11 +1539,9 @@
       "id": "SV8a-207",
       "name": "イルカマンex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-207 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 2000,
         "buyPrice": 1000,
@@ -1642,12 +1574,10 @@
     {
       "id": "PKM-10135645290816",
       "name": "メガゼラオラex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135645290816 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1700,
         "buyPrice": null,
@@ -1716,12 +1646,10 @@
     {
       "id": "PKM-10135645421888",
       "name": "メガシャンデラex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135645421888 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1500,
         "buyPrice": null,
@@ -1755,11 +1683,9 @@
       "id": "SV8a-203",
       "name": "ソウブレイズex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-203 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1500,
         "buyPrice": 1000,
@@ -1774,19 +1700,17 @@
     {
       "id": "PKM-15550347215168",
       "name": "シンボラーex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-15550347215168 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 1200,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/exsar109078m7-8449583.webp?v=1795819111"
       },
       "after": {
-        "nowPrice": 1200,
+        "nowPrice": 1100,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/exsar109078m7-8449583.webp?v=1795819111"
       }
@@ -1831,11 +1755,9 @@
       "id": "SV8a-221",
       "name": "ドラパルトex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-221 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1300,
         "buyPrice": 1000,
@@ -1850,12 +1772,10 @@
     {
       "id": "PKM-10218576380224",
       "name": "ヒガナの信頼",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10218576380224 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1200,
         "buyPrice": null,
@@ -1888,12 +1808,10 @@
     {
       "id": "PKM-10265832358208",
       "name": "ゲッコウガex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265832358208 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1100,
         "buyPrice": null,
@@ -1927,11 +1845,9 @@
       "id": "SV8a-222",
       "name": "タケルライコex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-222 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 1000,
         "buyPrice": 400,
@@ -1946,12 +1862,10 @@
     {
       "id": "PKM-10265831309632",
       "name": "ホゲータex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831309632 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 950,
         "buyPrice": null,
@@ -1985,11 +1899,9 @@
       "id": "SV8a-231",
       "name": "タロ",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-231 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 900,
         "buyPrice": 400,
@@ -2004,19 +1916,17 @@
     {
       "id": "PKM-10218576249152",
       "name": "メガゴルーグex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-10218576249152 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 850,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/exsar109076m6-2-5724998.webp?v=1786944607"
       },
       "after": {
-        "nowPrice": 850,
+        "nowPrice": 800,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/exsar109076m6-2-5724998.webp?v=1786944607"
       }
@@ -2024,12 +1934,10 @@
     {
       "id": "PKM-10135644733760",
       "name": "グラジオの決戦",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135644733760 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 800,
         "buyPrice": null,
@@ -2044,12 +1952,10 @@
     {
       "id": "PKM-10265831407936",
       "name": "ボーマンダex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831407936 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 800,
         "buyPrice": null,
@@ -2082,12 +1988,10 @@
     {
       "id": "SV8a-210",
       "name": "テツノカイナex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-210 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 800,
         "buyPrice": null,
@@ -2103,11 +2007,9 @@
       "id": "SV8a-230",
       "name": "スグリ",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-230 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 800,
         "buyPrice": 500,
@@ -2122,12 +2024,10 @@
     {
       "id": "PKM-10218576576832",
       "name": "ギリー",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10218576576832 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 750,
         "buyPrice": null,
@@ -2143,11 +2043,9 @@
       "id": "SV8a-201",
       "name": "オーガポン みどりのめんex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-201 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 700,
         "buyPrice": 500,
@@ -2162,12 +2060,10 @@
     {
       "id": "SV8a-227",
       "name": "アカマツ",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-227 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 700,
         "buyPrice": null,
@@ -2182,12 +2078,10 @@
     {
       "id": "PKM-10218575921472",
       "name": "メガグソクムシャex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10218575921472 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 650,
         "buyPrice": null,
@@ -2203,11 +2097,9 @@
       "id": "SV8a-204",
       "name": "オーガポン かまどのめんex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-204 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 650,
         "buyPrice": 300,
@@ -2223,11 +2115,9 @@
       "id": "SV8a-208",
       "name": "オーガポン いどのめんex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-208 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 650,
         "buyPrice": 400,
@@ -2243,11 +2133,9 @@
       "id": "SV8a-216",
       "name": "オーガポン いしずえのめんex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-216 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 600,
         "buyPrice": 400,
@@ -2263,11 +2151,9 @@
       "id": "SV8a-226",
       "name": "テラパゴスex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-226 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 600,
         "buyPrice": 250,
@@ -2372,12 +2258,10 @@
     {
       "id": "PKM-10218576642368",
       "name": "メガレックウザex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10218576642368 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 60000,
         "buyPrice": null,
@@ -2412,10 +2296,10 @@
       "name": "まんたんのくすり",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 50000,
+        "nowPrice": 48000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/ur058051bw8-b-7090490.jpg?v=1796372706"
       },
@@ -2464,19 +2348,17 @@
     {
       "id": "PKM-15550347772224",
       "name": "メガルカリオZex",
-      "ok": false,
-      "successfulSources": 0,
-      "changed": false,
-      "notes": [
-        "sale failed: PKM-15550347772224 sale HTTP 404"
-      ],
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
       "before": {
         "nowPrice": 46000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/Lh5w13COuaVRfl1PoXIvrcRNKRZntfO0SLlkhLUo.webp?v=1796264683"
       },
       "after": {
-        "nowPrice": 46000,
+        "nowPrice": 45000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/Lh5w13COuaVRfl1PoXIvrcRNKRZntfO0SLlkhLUo.webp?v=1796264683"
       }
@@ -2556,12 +2438,10 @@
     {
       "id": "PKM-10135645716800",
       "name": "メガダークライex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10135645716800 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 33000,
         "buyPrice": null,
@@ -2686,10 +2566,10 @@
       "name": "ミュウ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 21000,
+        "nowPrice": 20000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/ur030028s8a-3079226.jpg?v=1796372287"
       },
@@ -2758,10 +2638,10 @@
       "name": "MライボルトEX",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 18000,
+        "nowPrice": 16000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mexur096088xy4-8334038.jpg?v=1796372708"
       },
@@ -3010,10 +2890,10 @@
       "name": "レックウザVMAX",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 9500,
+        "nowPrice": 9000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vmaxur284184s8b-9851097.jpg?v=1796372288"
       },
@@ -3028,7 +2908,7 @@
       "name": "オリジンディアルガVSTAR",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 9500,
@@ -3037,7 +2917,7 @@
       },
       "after": {
         "nowPrice": 9500,
-        "buyPrice": 6600,
+        "buyPrice": 6700,
         "image": "https://www.hareruya2.com/cdn/shop/products/vstarur260172s12a-2-7273862.jpg?v=1784194028"
       }
     },
@@ -3297,11 +3177,9 @@
       "id": "SV8a-236",
       "name": "ピカチュウex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-236 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 6500,
         "buyPrice": 4000,
@@ -3370,12 +3248,10 @@
     {
       "id": "PKM-10265831145792",
       "name": "ミュウex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831145792 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 5300,
         "buyPrice": null,
@@ -3410,10 +3286,10 @@
       "name": "ポケモン通信",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 5000,
+        "nowPrice": 4500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur116095sm9-2-5626560.jpg?v=1784218629"
       },
@@ -3516,12 +3392,10 @@
     {
       "id": "PKM-10265831375168",
       "name": "ミュウツーex",
-      "ok": false,
-      "successfulSources": 0,
+      "ok": true,
+      "successfulSources": 1,
       "changed": false,
-      "notes": [
-        "sale failed: PKM-10265831375168 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 4000,
         "buyPrice": null,
@@ -3556,10 +3430,10 @@
       "name": "ガラルニャイキング",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 3400,
+        "nowPrice": 3000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/ur113096s2-7037742.jpg?v=1796372289"
       },
@@ -3735,11 +3609,9 @@
       "id": "SV9-130",
       "name": "ナンジャモのハラバリーex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV9-130 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 2800,
         "buyPrice": 2100,
@@ -4493,11 +4365,9 @@
       "id": "SV8a-237",
       "name": "テラパゴスex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-237 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 900,
         "buyPrice": 600,
@@ -4801,11 +4671,9 @@
       "id": "SV8a-234",
       "name": "オーガポン みどりのめんex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
-      "notes": [
-        "sale failed: SV8a-234 sale HTTP 404"
-      ],
+      "notes": [],
       "before": {
         "nowPrice": 700,
         "buyPrice": 500,
@@ -5763,13 +5631,13 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 13000,
+        "nowPrice": 15000,
         "buyPrice": 10000,
         "image": "https://www.hareruya2.com/cdn/shop/products/vcsr083067s9a-2-5354856.jpg?v=1784198289"
       },
       "after": {
         "nowPrice": 15000,
-        "buyPrice": 10000,
+        "buyPrice": 12000,
         "image": "https://www.hareruya2.com/cdn/shop/products/vcsr083067s9a-2-5354856.jpg?v=1784198289"
       }
     },
@@ -5778,10 +5646,10 @@
       "name": "ゼラオラV",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 1500,
+        "nowPrice": 1600,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vcsr224184s8b-5904568.jpg?v=1796372289"
       },
@@ -5978,10 +5846,10 @@
       "name": "ルザミーネ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 160000,
+        "nowPrice": 150000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm4a-2-5157701.jpg?v=1784224512"
       },
@@ -6672,10 +6540,10 @@
       "name": "AZ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 40000,
+        "nowPrice": 35000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/azsr093088xy4-5209421.jpg?v=1796372288"
       },
@@ -6690,10 +6558,10 @@
       "name": "サカキの計画",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 40000,
+        "nowPrice": 38000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr064059xy8-r-2737912.jpg?v=1796372230"
       },
@@ -6816,10 +6684,10 @@
       "name": "ポケモンだいすきクラブ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 32000,
+        "nowPrice": 30000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr087080xy2-5043277.jpg?v=1796372230"
       },
@@ -7091,13 +6959,13 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 26000,
+        "nowPrice": 25000,
         "buyPrice": 19000,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsasr103100s9-2-1538512.jpg?v=1784201233"
       },
       "after": {
         "nowPrice": 25000,
-        "buyPrice": 19000,
+        "buyPrice": 18000,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsasr103100s9-2-1538512.jpg?v=1784201233"
       }
     },
@@ -7106,10 +6974,10 @@
       "name": "フラダリの奥の手",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 25000,
+        "nowPrice": 22000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr095088xy4-5046427.jpg?v=1796372229"
       },
@@ -7124,10 +6992,10 @@
       "name": "ナタネ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 25000,
+        "nowPrice": 22000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/sr070066sm5s-2-9209170.jpg?v=1784223009"
       },
@@ -7142,10 +7010,10 @@
       "name": "アクロマ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 24000,
+        "nowPrice": 22000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr075070bw7-5015142.jpg?v=1796372229"
       },
@@ -7196,10 +7064,10 @@
       "name": "リーフィアV:SA",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 21000,
+        "nowPrice": 20000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vsasr071069s6a-1127781.jpg?v=1796372708"
       },
@@ -7412,10 +7280,10 @@
       "name": "ソニア",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 18000,
+        "nowPrice": 16000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr077070s1a-9393844.jpg?v=1796372288"
       },
@@ -7430,10 +7298,10 @@
       "name": "クセロシキ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 18000,
+        "nowPrice": 16000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr094088xy4-2457942.jpg?v=1796372231"
       },
@@ -7448,10 +7316,10 @@
       "name": "ミツル",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 18000,
+        "nowPrice": 16000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr089078xy6-8111581.jpg?v=1796372228"
       },
@@ -7668,10 +7536,10 @@
       "name": "ミカン",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 14000,
+        "nowPrice": 13000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/sr058052sm8a-2-5402378.jpg?v=1784220311"
       },
@@ -8064,10 +7932,10 @@
       "name": "カトレア",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 9500,
+        "nowPrice": 9000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr080070s6k-3160526.jpg?v=1796372708"
       },
@@ -8154,10 +8022,10 @@
       "name": "レックウザV",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 9400,
+        "nowPrice": 9000,
         "buyPrice": null,
         "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vsr075067s7r-1249557.jpg?v=1796372288"
       },
@@ -8388,7 +8256,7 @@
       "name": "アルセウスV",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 8200,
@@ -8397,7 +8265,7 @@
       },
       "after": {
         "nowPrice": 8200,
-        "buyPrice": 6000,
+        "buyPrice": 6100,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsasr112100s9-2-9337984.jpg?v=1784202612"
       }
     },

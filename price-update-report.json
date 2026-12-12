@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "total": 500,
   "successfulCards": 490,
-  "changedCards": 40,
+  "changedCards": 30,
   "failedCards": 10,
   "report": [
     {
@@ -13,13 +13,13 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 70000,
+        "nowPrice": 65000,
         "buyPrice": 55000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar347190sv4a-2-4176366.jpg?v=1784188272"
       },
       "after": {
         "nowPrice": 65000,
-        "buyPrice": 55000,
+        "buyPrice": 54000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar347190sv4a-2-4176366.jpg?v=1784188272"
       }
     },
@@ -46,35 +46,17 @@
       "name": "ブラッキーex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 45000,
-        "buyPrice": 30000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/38p2snDnhwT4rUx3vZUxMSXdP77e20mYdMh3el9I.webp?v=1796360596"
-      },
-      "after": {
-        "nowPrice": 45000,
-        "buyPrice": 30000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/38p2snDnhwT4rUx3vZUxMSXdP77e20mYdMh3el9I.webp?v=1796360596"
-      }
-    },
-    {
-      "id": "SV3-134",
-      "name": "リザードンex",
-      "ok": true,
-      "successfulSources": 2,
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 33000,
-        "buyPrice": 26000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar134108sv3-2-5782292.jpg?v=1784192412"
+        "nowPrice": 45000,
+        "buyPrice": 30000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/38p2snDnhwT4rUx3vZUxMSXdP77e20mYdMh3el9I.webp?v=1796360596"
       },
       "after": {
-        "nowPrice": 32000,
-        "buyPrice": 26000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar134108sv3-2-5782292.jpg?v=1784192412"
+        "nowPrice": 45000,
+        "buyPrice": 32000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/38p2snDnhwT4rUx3vZUxMSXdP77e20mYdMh3el9I.webp?v=1796360596"
       }
     },
     {
@@ -82,10 +64,10 @@
       "name": "ミュウex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 33000,
+        "nowPrice": 32000,
         "buyPrice": 26000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar205165sv2a-2-6411840.jpg?v=1784189472"
       },
@@ -93,6 +75,42 @@
         "nowPrice": 32000,
         "buyPrice": 26000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar205165sv2a-2-6411840.jpg?v=1784189472"
+      }
+    },
+    {
+      "id": "SV3-134",
+      "name": "リザードンex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 32000,
+        "buyPrice": 26000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar134108sv3-2-5782292.jpg?v=1784192412"
+      },
+      "after": {
+        "nowPrice": 32000,
+        "buyPrice": 26000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar134108sv3-2-5782292.jpg?v=1784192412"
+      }
+    },
+    {
+      "id": "SV4a-349",
+      "name": "リザードンex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 32000,
+        "buyPrice": 27000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar349190sv4a-2-1867817.jpg?v=1784189053"
+      },
+      "after": {
+        "nowPrice": 32000,
+        "buyPrice": 27000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar349190sv4a-2-1867817.jpg?v=1784189053"
       }
     },
     {
@@ -114,32 +132,14 @@
       }
     },
     {
-      "id": "SV4a-349",
-      "name": "リザードンex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 33000,
-        "buyPrice": 27000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar349190sv4a-2-1867817.jpg?v=1784189053"
-      },
-      "after": {
-        "nowPrice": 32000,
-        "buyPrice": 27000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar349190sv4a-2-1867817.jpg?v=1784189053"
-      }
-    },
-    {
       "id": "SV5a-090",
       "name": "ゲッコウガex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 29000,
+        "nowPrice": 28000,
         "buyPrice": 23000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar090066sv5a-3587541.jpg?v=1781526315"
       },
@@ -186,14 +186,32 @@
       }
     },
     {
-      "id": "SV9-126",
-      "name": "リーリエのピッピex",
+      "id": "SV2a-200",
+      "name": "フシギバナex",
       "ok": true,
       "successfulSources": 2,
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 19000,
+        "nowPrice": 18000,
+        "buyPrice": 14000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar200165sv2a-2-8170691.jpg?v=1784189529"
+      },
+      "after": {
+        "nowPrice": 18000,
+        "buyPrice": 15000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar200165sv2a-2-8170691.jpg?v=1784189529"
+      }
+    },
+    {
+      "id": "SV9-126",
+      "name": "リーリエのピッピex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 18000,
         "buyPrice": 15000,
         "image": "https://www.hareruya2.com/cdn/shop/files/m6YywWavYEDZk6k9mOLR31oZ06ROJri6ZrLVZo3P.webp?v=1796267576"
       },
@@ -208,7 +226,7 @@
       "name": "カメックスex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 17000,
@@ -217,44 +235,8 @@
       },
       "after": {
         "nowPrice": 17000,
-        "buyPrice": 11000,
+        "buyPrice": 12000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar202165sv2a-2-9864350.jpg?v=1784189473"
-      }
-    },
-    {
-      "id": "SV7a-091",
-      "name": "ルチアのアピール",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 16000,
-        "buyPrice": 12000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/sar091064sv7a-7396981.jpg?v=1781520856"
-      },
-      "after": {
-        "nowPrice": 15000,
-        "buyPrice": 12000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/sar091064sv7a-7396981.jpg?v=1781520856"
-      }
-    },
-    {
-      "id": "SV2a-200",
-      "name": "フシギバナex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 17000,
-        "buyPrice": 14000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar200165sv2a-2-8170691.jpg?v=1784189529"
-      },
-      "after": {
-        "nowPrice": 18000,
-        "buyPrice": 14000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar200165sv2a-2-8170691.jpg?v=1784189529"
       }
     },
     {
@@ -262,10 +244,10 @@
       "name": "サンダーex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 16000,
+        "nowPrice": 15000,
         "buyPrice": 12000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar204165sv2a-2-1665282.jpg?v=1784189472"
       },
@@ -276,57 +258,21 @@
       }
     },
     {
-      "id": "PKM-15550347673920",
-      "name": "メガルカリオZex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/X0jYWrEO1g4YHyaoLlWumekBP8WKt2XyUqQzY6II.webp?v=1796264664"
-      },
-      "after": {
-        "nowPrice": 13000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/X0jYWrEO1g4YHyaoLlWumekBP8WKt2XyUqQzY6II.webp?v=1796264664"
-      }
-    },
-    {
-      "id": "SV8a-212",
-      "name": "ニンフィアex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 13000,
-        "buyPrice": 9000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/US4yDGjDZD0tWohh0T6v6tQ0qHKu9UC9wSEFhVCO.webp?v=1796295090"
-      },
-      "after": {
-        "nowPrice": 12000,
-        "buyPrice": 9000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/US4yDGjDZD0tWohh0T6v6tQ0qHKu9UC9wSEFhVCO.webp?v=1796295090"
-      }
-    },
-    {
-      "id": "SV4a-348",
-      "name": "サーナイトex",
+      "id": "SV7a-091",
+      "name": "ルチアのアピール",
       "ok": true,
       "successfulSources": 2,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 13000,
-        "buyPrice": 10000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar348190sv4a-2-3553258.jpg?v=1784189054"
+        "nowPrice": 15000,
+        "buyPrice": 12000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/sar091064sv7a-7396981.jpg?v=1781520856"
       },
       "after": {
-        "nowPrice": 13000,
-        "buyPrice": 10000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar348190sv4a-2-3553258.jpg?v=1784189054"
+        "nowPrice": 15000,
+        "buyPrice": 12000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/sar091064sv7a-7396981.jpg?v=1781520856"
       }
     },
     {
@@ -348,21 +294,39 @@
       }
     },
     {
-      "id": "S12a-212",
-      "name": "リザードンVSTAR",
+      "id": "PKM-15550347673920",
+      "name": "メガルカリオZex",
       "ok": true,
-      "successfulSources": 2,
-      "changed": true,
+      "successfulSources": 1,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 11000,
-        "buyPrice": 9000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
+        "nowPrice": 13000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/X0jYWrEO1g4YHyaoLlWumekBP8WKt2XyUqQzY6II.webp?v=1796264664"
       },
       "after": {
-        "nowPrice": 10000,
-        "buyPrice": 9000,
-        "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
+        "nowPrice": 13000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/X0jYWrEO1g4YHyaoLlWumekBP8WKt2XyUqQzY6II.webp?v=1796264664"
+      }
+    },
+    {
+      "id": "SV4a-348",
+      "name": "サーナイトex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 13000,
+        "buyPrice": 10000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar348190sv4a-2-3553258.jpg?v=1784189054"
+      },
+      "after": {
+        "nowPrice": 13000,
+        "buyPrice": 10000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar348190sv4a-2-3553258.jpg?v=1784189054"
       }
     },
     {
@@ -384,6 +348,42 @@
       }
     },
     {
+      "id": "SV8a-212",
+      "name": "ニンフィアex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 12000,
+        "buyPrice": 9000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/US4yDGjDZD0tWohh0T6v6tQ0qHKu9UC9wSEFhVCO.webp?v=1796295090"
+      },
+      "after": {
+        "nowPrice": 12000,
+        "buyPrice": 9000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/US4yDGjDZD0tWohh0T6v6tQ0qHKu9UC9wSEFhVCO.webp?v=1796295090"
+      }
+    },
+    {
+      "id": "S12a-212",
+      "name": "リザードンVSTAR",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 10000,
+        "buyPrice": 9000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
+      },
+      "after": {
+        "nowPrice": 10000,
+        "buyPrice": 8000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/vstarsar212172s12a-2-4898095.jpg?v=1784197389"
+      }
+    },
+    {
       "id": "SV5a-092",
       "name": "サザレ",
       "ok": true,
@@ -399,24 +399,6 @@
         "nowPrice": 9500,
         "buyPrice": 7600,
         "image": "https://www.hareruya2.com/cdn/shop/products/sar092066sv5a-5944878.jpg?v=1781526314"
-      }
-    },
-    {
-      "id": "SV9-125",
-      "name": "ナンジャモのハラバリーex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 7900,
-        "buyPrice": 6000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/bOfcmFML4CZXGbl3Q3llKWqulAz9f8wkaEwo6vrY.webp?v=1796282982"
-      },
-      "after": {
-        "nowPrice": 7800,
-        "buyPrice": 6000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/bOfcmFML4CZXGbl3Q3llKWqulAz9f8wkaEwo6vrY.webp?v=1796282982"
       }
     },
     {
@@ -438,24 +420,6 @@
       }
     },
     {
-      "id": "SV1V-105",
-      "name": "ミモザ",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 7700,
-        "buyPrice": 5300,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sar105078sv1v-2-9463985.jpg?v=1784195708"
-      },
-      "after": {
-        "nowPrice": 7700,
-        "buyPrice": 5300,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sar105078sv1v-2-9463985.jpg?v=1784195708"
-      }
-    },
-    {
       "id": "SV2a-203",
       "name": "フーディンex",
       "ok": true,
@@ -463,32 +427,50 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 7500,
+        "nowPrice": 7800,
         "buyPrice": 6000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar203165sv2a-2-3502155.jpg?v=1784189472"
       },
       "after": {
         "nowPrice": 7800,
-        "buyPrice": 6000,
+        "buyPrice": 6200,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar203165sv2a-2-3502155.jpg?v=1784189472"
       }
     },
     {
-      "id": "SV8a-206",
-      "name": "グレイシアex",
+      "id": "SV9-125",
+      "name": "ナンジャモのハラバリーex",
       "ok": true,
       "successfulSources": 2,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 6900,
-        "buyPrice": 5000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ku3oDlD2IkZiNpH1nT7j8LKGZs2zzSCsKYuh2s0A.webp?v=1796294360"
+        "nowPrice": 7800,
+        "buyPrice": 6000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/bOfcmFML4CZXGbl3Q3llKWqulAz9f8wkaEwo6vrY.webp?v=1796282982"
       },
       "after": {
-        "nowPrice": 6900,
-        "buyPrice": 5000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ku3oDlD2IkZiNpH1nT7j8LKGZs2zzSCsKYuh2s0A.webp?v=1796294360"
+        "nowPrice": 7800,
+        "buyPrice": 6000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/bOfcmFML4CZXGbl3Q3llKWqulAz9f8wkaEwo6vrY.webp?v=1796282982"
+      }
+    },
+    {
+      "id": "SV1V-105",
+      "name": "ミモザ",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 7700,
+        "buyPrice": 5300,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sar105078sv1v-2-9463985.jpg?v=1784195708"
+      },
+      "after": {
+        "nowPrice": 7700,
+        "buyPrice": 5400,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sar105078sv1v-2-9463985.jpg?v=1784195708"
       }
     },
     {
@@ -510,11 +492,29 @@
       }
     },
     {
+      "id": "SV8a-206",
+      "name": "グレイシアex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 6900,
+        "buyPrice": 5000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ku3oDlD2IkZiNpH1nT7j8LKGZs2zzSCsKYuh2s0A.webp?v=1796294360"
+      },
+      "after": {
+        "nowPrice": 6900,
+        "buyPrice": 5000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ku3oDlD2IkZiNpH1nT7j8LKGZs2zzSCsKYuh2s0A.webp?v=1796294360"
+      }
+    },
+    {
       "id": "SV4M-090",
       "name": "チルタリスex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 6800,
@@ -523,7 +523,7 @@
       },
       "after": {
         "nowPrice": 6800,
-        "buyPrice": 5100,
+        "buyPrice": 5200,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar090066sv4m-2-3275055.jpg?v=1784189292"
       }
     },
@@ -550,7 +550,7 @@
       "name": "エリカの招待",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 6500,
@@ -559,7 +559,7 @@
       },
       "after": {
         "nowPrice": 6500,
-        "buyPrice": 4500,
+        "buyPrice": 4700,
         "image": "https://www.hareruya2.com/cdn/shop/products/sar206165sv2a-2-1888118.jpg?v=1784189471"
       }
     },
@@ -582,24 +582,6 @@
       }
     },
     {
-      "id": "SV8a-205",
-      "name": "シャワーズex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 6300,
-        "buyPrice": 4000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/Z3zJYHtcoxzPPFC6HJZniPmgtTTe0esOXpbg90On.webp?v=1796364253"
-      },
-      "after": {
-        "nowPrice": 6300,
-        "buyPrice": 4000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/Z3zJYHtcoxzPPFC6HJZniPmgtTTe0esOXpbg90On.webp?v=1796364253"
-      }
-    },
-    {
       "id": "SV8a-211",
       "name": "エーフィex",
       "ok": true,
@@ -615,6 +597,24 @@
         "nowPrice": 6500,
         "buyPrice": 4800,
         "image": "https://www.hareruya2.com/cdn/shop/files/TmEQDs3hsb2BsTHtIonBfcPBPoWHrRMViykj8SVc.webp?v=1796360419"
+      }
+    },
+    {
+      "id": "SV8a-205",
+      "name": "シャワーズex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 6300,
+        "buyPrice": 4000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Z3zJYHtcoxzPPFC6HJZniPmgtTTe0esOXpbg90On.webp?v=1796364253"
+      },
+      "after": {
+        "nowPrice": 6300,
+        "buyPrice": 4000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Z3zJYHtcoxzPPFC6HJZniPmgtTTe0esOXpbg90On.webp?v=1796364253"
       }
     },
     {
@@ -636,60 +636,6 @@
       }
     },
     {
-      "id": "PKM-15550347706688",
-      "name": "メガガブリアスZex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 4700,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/8Liopf1YH3a9D0ChkbSH9F9lYoHcKJkPBVMijqIo.webp?v=1796264669"
-      },
-      "after": {
-        "nowPrice": 4500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/8Liopf1YH3a9D0ChkbSH9F9lYoHcKJkPBVMijqIo.webp?v=1796264669"
-      }
-    },
-    {
-      "id": "PKM-10265831473472",
-      "name": "ミュウex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 4800,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/J07bZvfRr0dAyB3Rs2eU5eAjjM4eWbjKyRSJ0VUf.webp?v=1790245550"
-      },
-      "after": {
-        "nowPrice": 4800,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/J07bZvfRr0dAyB3Rs2eU5eAjjM4eWbjKyRSJ0VUf.webp?v=1790245550"
-      }
-    },
-    {
-      "id": "PKM-10265831899456",
-      "name": "ピカチュウex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 4900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/BMSwX8NwfHqe1YgtifXULq7bvVEZWhUqEf6NYUzI.webp?v=1790245547"
-      },
-      "after": {
-        "nowPrice": 4900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/BMSwX8NwfHqe1YgtifXULq7bvVEZWhUqEf6NYUzI.webp?v=1790245547"
-      }
-    },
-    {
       "id": "SV8a-202",
       "name": "ブースターex",
       "ok": true,
@@ -708,21 +654,21 @@
       }
     },
     {
-      "id": "PKM-15550346559808",
-      "name": "メガアブソルZex",
+      "id": "PKM-10265831899456",
+      "name": "ピカチュウex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4400,
+        "nowPrice": 5000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/GbBcLo7N1TwFPo6AWBGke5WGIcKwWwDxnzjoQn1p.webp?v=1796264680"
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/BMSwX8NwfHqe1YgtifXULq7bvVEZWhUqEf6NYUzI.webp?v=1790245547"
       },
       "after": {
-        "nowPrice": 4300,
+        "nowPrice": 5000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/GbBcLo7N1TwFPo6AWBGke5WGIcKwWwDxnzjoQn1p.webp?v=1796264680"
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/BMSwX8NwfHqe1YgtifXULq7bvVEZWhUqEf6NYUzI.webp?v=1790245547"
       }
     },
     {
@@ -744,6 +690,24 @@
       }
     },
     {
+      "id": "SV7-129",
+      "name": "バウッツェルex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 5000,
+        "buyPrice": 3800,
+        "image": "https://www.hareruya2.com/cdn/shop/files/GFltzc7OGtUfhRMdO5gzVYCz21AbXGo3doGwiYma.webp?v=1721285468"
+      },
+      "after": {
+        "nowPrice": 5000,
+        "buyPrice": 3900,
+        "image": "https://www.hareruya2.com/cdn/shop/files/GFltzc7OGtUfhRMdO5gzVYCz21AbXGo3doGwiYma.webp?v=1721285468"
+      }
+    },
+    {
       "id": "S12a-228",
       "name": "ダークライVSTAR",
       "ok": true,
@@ -762,21 +726,21 @@
       }
     },
     {
-      "id": "SV7-129",
-      "name": "バウッツェルex",
+      "id": "PKM-10265831473472",
+      "name": "ミュウex",
       "ok": true,
-      "successfulSources": 2,
+      "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 5000,
-        "buyPrice": 3800,
-        "image": "https://www.hareruya2.com/cdn/shop/files/GFltzc7OGtUfhRMdO5gzVYCz21AbXGo3doGwiYma.webp?v=1721285468"
+        "nowPrice": 4800,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/J07bZvfRr0dAyB3Rs2eU5eAjjM4eWbjKyRSJ0VUf.webp?v=1790245550"
       },
       "after": {
-        "nowPrice": 5000,
-        "buyPrice": 3800,
-        "image": "https://www.hareruya2.com/cdn/shop/files/GFltzc7OGtUfhRMdO5gzVYCz21AbXGo3doGwiYma.webp?v=1721285468"
+        "nowPrice": 4800,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/J07bZvfRr0dAyB3Rs2eU5eAjjM4eWbjKyRSJ0VUf.webp?v=1790245550"
       }
     },
     {
@@ -798,39 +762,21 @@
       }
     },
     {
-      "id": "SV8a-223",
-      "name": "イーブイex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 4400,
-        "buyPrice": 2600,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar223187sv8a-6067890.webp?v=1781516290"
-      },
-      "after": {
-        "nowPrice": 4400,
-        "buyPrice": 2600,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar223187sv8a-6067890.webp?v=1781516290"
-      }
-    },
-    {
-      "id": "PKM-10265831342400",
-      "name": "ゲンガーex",
+      "id": "PKM-10218576085312",
+      "name": "ライコウex",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4000,
+        "nowPrice": 4500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/Yo1vIPy63XdgOkDOPPdJy6ZKFRXpWOQg1E8IEH54.webp?v=1790245563"
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/4f0Wk2nc7dxybIVNuLxdKXbqgdpNlfodUaEQ2w8e.webp?v=1796264885"
       },
       "after": {
-        "nowPrice": 4000,
+        "nowPrice": 4500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/Yo1vIPy63XdgOkDOPPdJy6ZKFRXpWOQg1E8IEH54.webp?v=1790245563"
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/4f0Wk2nc7dxybIVNuLxdKXbqgdpNlfodUaEQ2w8e.webp?v=1796264885"
       }
     },
     {
@@ -852,6 +798,78 @@
       }
     },
     {
+      "id": "PKM-15550347706688",
+      "name": "メガガブリアスZex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 4500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/8Liopf1YH3a9D0ChkbSH9F9lYoHcKJkPBVMijqIo.webp?v=1796264669"
+      },
+      "after": {
+        "nowPrice": 4300,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/8Liopf1YH3a9D0ChkbSH9F9lYoHcKJkPBVMijqIo.webp?v=1796264669"
+      }
+    },
+    {
+      "id": "SV3a-087",
+      "name": "サーフゴーex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 4500,
+        "buyPrice": 3500,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar087062sv3a-2-8955206.jpg?v=1784188510"
+      },
+      "after": {
+        "nowPrice": 4500,
+        "buyPrice": 3600,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exsar087062sv3a-2-8955206.jpg?v=1784188510"
+      }
+    },
+    {
+      "id": "SV8a-223",
+      "name": "イーブイex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 4400,
+        "buyPrice": 2600,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar223187sv8a-6067890.webp?v=1781516290"
+      },
+      "after": {
+        "nowPrice": 4400,
+        "buyPrice": 2600,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar223187sv8a-6067890.webp?v=1781516290"
+      }
+    },
+    {
+      "id": "PKM-15550346559808",
+      "name": "メガアブソルZex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 4300,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/GbBcLo7N1TwFPo6AWBGke5WGIcKwWwDxnzjoQn1p.webp?v=1796264680"
+      },
+      "after": {
+        "nowPrice": 4300,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/GbBcLo7N1TwFPo6AWBGke5WGIcKwWwDxnzjoQn1p.webp?v=1796264680"
+      }
+    },
+    {
       "id": "S12a-215",
       "name": "スイクンV",
       "ok": true,
@@ -870,21 +888,21 @@
       }
     },
     {
-      "id": "SV3a-087",
-      "name": "サーフゴーex",
+      "id": "PKM-10265831342400",
+      "name": "ゲンガーex",
       "ok": true,
-      "successfulSources": 2,
+      "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4500,
-        "buyPrice": 3500,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar087062sv3a-2-8955206.jpg?v=1784188510"
+        "nowPrice": 4000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Yo1vIPy63XdgOkDOPPdJy6ZKFRXpWOQg1E8IEH54.webp?v=1790245563"
       },
       "after": {
-        "nowPrice": 4500,
-        "buyPrice": 3500,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exsar087062sv3a-2-8955206.jpg?v=1784188510"
+        "nowPrice": 4000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Yo1vIPy63XdgOkDOPPdJy6ZKFRXpWOQg1E8IEH54.webp?v=1790245563"
       }
     },
     {
@@ -960,47 +978,11 @@
       }
     },
     {
-      "id": "PKM-10218576085312",
-      "name": "ライコウex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 4000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/4f0Wk2nc7dxybIVNuLxdKXbqgdpNlfodUaEQ2w8e.webp?v=1796264885"
-      },
-      "after": {
-        "nowPrice": 4000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/4f0Wk2nc7dxybIVNuLxdKXbqgdpNlfodUaEQ2w8e.webp?v=1796264885"
-      }
-    },
-    {
-      "id": "PKM-15550347608384",
-      "name": "コルニの本気",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 2500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/e2Yw5t1FeFMkyRnaiENhwccIpwfbIVYEnxuaspkY.webp?v=1796264695"
-      },
-      "after": {
-        "nowPrice": 2500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/e2Yw5t1FeFMkyRnaiENhwccIpwfbIVYEnxuaspkY.webp?v=1796264695"
-      }
-    },
-    {
       "id": "SV3a-085",
       "name": "ガブリアスex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 3800,
@@ -1009,7 +991,7 @@
       },
       "after": {
         "nowPrice": 3800,
-        "buyPrice": 2800,
+        "buyPrice": 2900,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar085062sv3a-2-4742368.jpg?v=1784188510"
       }
     },
@@ -1018,7 +1000,7 @@
       "name": "ボーマンダex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 3800,
@@ -1027,7 +1009,7 @@
       },
       "after": {
         "nowPrice": 3800,
-        "buyPrice": 2700,
+        "buyPrice": 2800,
         "image": "https://www.hareruya2.com/cdn/shop/files/exsar129100sv9-8642891.webp?v=1781515990"
       }
     },
@@ -1104,42 +1086,6 @@
       }
     },
     {
-      "id": "PKM-10135644602688",
-      "name": "モルペコex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 2900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/yt3l9hy23MZa2yJufF7ilyPAo0ryh9TZ4CgqEzaY.webp?v=1796265133"
-      },
-      "after": {
-        "nowPrice": 2900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/yt3l9hy23MZa2yJufF7ilyPAo0ryh9TZ4CgqEzaY.webp?v=1796265133"
-      }
-    },
-    {
-      "id": "PKM-10135644897600",
-      "name": "ムク",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 2900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/0kQW6umAhBw5SRr6jhnPb5aQj5NojJXvYAkuMlfe.webp?v=1796265146"
-      },
-      "after": {
-        "nowPrice": 2900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/0kQW6umAhBw5SRr6jhnPb5aQj5NojJXvYAkuMlfe.webp?v=1796265146"
-      }
-    },
-    {
       "id": "SV4K-088",
       "name": "グソクムシャex",
       "ok": true,
@@ -1194,6 +1140,60 @@
       }
     },
     {
+      "id": "SV8a-224",
+      "name": "イーブイex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 3000,
+        "buyPrice": 2300,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ZngTt7t601ZXRvvk2RPyRKWXM9tBdoChLJVT03W2.webp?v=1796360676"
+      },
+      "after": {
+        "nowPrice": 3000,
+        "buyPrice": 2300,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ZngTt7t601ZXRvvk2RPyRKWXM9tBdoChLJVT03W2.webp?v=1796360676"
+      }
+    },
+    {
+      "id": "PKM-10135644602688",
+      "name": "モルペコex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 2900,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/yt3l9hy23MZa2yJufF7ilyPAo0ryh9TZ4CgqEzaY.webp?v=1796265133"
+      },
+      "after": {
+        "nowPrice": 2900,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/yt3l9hy23MZa2yJufF7ilyPAo0ryh9TZ4CgqEzaY.webp?v=1796265133"
+      }
+    },
+    {
+      "id": "PKM-10135644897600",
+      "name": "ムク",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 2900,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/0kQW6umAhBw5SRr6jhnPb5aQj5NojJXvYAkuMlfe.webp?v=1796265146"
+      },
+      "after": {
+        "nowPrice": 2800,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/0kQW6umAhBw5SRr6jhnPb5aQj5NojJXvYAkuMlfe.webp?v=1796265146"
+      }
+    },
+    {
       "id": "SV7-127",
       "name": "カミツオロチex",
       "ok": true,
@@ -1230,39 +1230,21 @@
       }
     },
     {
-      "id": "SV8a-224",
-      "name": "イーブイex",
+      "id": "PKM-10265831964992",
+      "name": "ミュウツーex",
       "ok": true,
-      "successfulSources": 2,
+      "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 3000,
-        "buyPrice": 2300,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ZngTt7t601ZXRvvk2RPyRKWXM9tBdoChLJVT03W2.webp?v=1796360676"
+        "nowPrice": 2800,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/h7yniJDEBNz4W1Q2Bwv3o6YftzYwR0mvM1dNTVOy.webp?v=1790245542"
       },
       "after": {
-        "nowPrice": 3000,
-        "buyPrice": 2300,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ZngTt7t601ZXRvvk2RPyRKWXM9tBdoChLJVT03W2.webp?v=1796360676"
-      }
-    },
-    {
-      "id": "PKM-15550348034368",
-      "name": "マキシの熱血",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 1900,
+        "nowPrice": 2800,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
-      },
-      "after": {
-        "nowPrice": 2000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
+        "image": "https://www.hareruya2.com/cdn/shop/files/h7yniJDEBNz4W1Q2Bwv3o6YftzYwR0mvM1dNTVOy.webp?v=1790245542"
       }
     },
     {
@@ -1320,24 +1302,6 @@
       }
     },
     {
-      "id": "PKM-10265831964992",
-      "name": "ミュウツーex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 2800,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/h7yniJDEBNz4W1Q2Bwv3o6YftzYwR0mvM1dNTVOy.webp?v=1790245542"
-      },
-      "after": {
-        "nowPrice": 2800,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/h7yniJDEBNz4W1Q2Bwv3o6YftzYwR0mvM1dNTVOy.webp?v=1790245542"
-      }
-    },
-    {
       "id": "S12a-226",
       "name": "ルカリオVSTAR",
       "ok": true,
@@ -1374,21 +1338,21 @@
       }
     },
     {
-      "id": "PKM-10265831768384",
-      "name": "ニンフィアex",
+      "id": "PKM-15550347608384",
+      "name": "コルニの本気",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 2400,
+        "nowPrice": 2500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/5WhFNlg1GxSEWwxXWQITQamXrBTX41Hzn1f8RzGz.webp?v=1790245554"
+        "image": "https://www.hareruya2.com/cdn/shop/files/e2Yw5t1FeFMkyRnaiENhwccIpwfbIVYEnxuaspkY.webp?v=1796264695"
       },
       "after": {
-        "nowPrice": 2400,
+        "nowPrice": 2500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/5WhFNlg1GxSEWwxXWQITQamXrBTX41Hzn1f8RzGz.webp?v=1790245554"
+        "image": "https://www.hareruya2.com/cdn/shop/files/e2Yw5t1FeFMkyRnaiENhwccIpwfbIVYEnxuaspkY.webp?v=1796264695"
       }
     },
     {
@@ -1410,21 +1374,21 @@
       }
     },
     {
-      "id": "SV4a-354",
-      "name": "ボタン",
+      "id": "PKM-10265831768384",
+      "name": "ニンフィアex",
       "ok": true,
-      "successfulSources": 2,
+      "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 1900,
-        "buyPrice": 1500,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sar354190sv4a-2-6176353.jpg?v=1784190367"
+        "nowPrice": 2400,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/5WhFNlg1GxSEWwxXWQITQamXrBTX41Hzn1f8RzGz.webp?v=1790245554"
       },
       "after": {
-        "nowPrice": 1900,
-        "buyPrice": 1500,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sar354190sv4a-2-6176353.jpg?v=1784190367"
+        "nowPrice": 2400,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/5WhFNlg1GxSEWwxXWQITQamXrBTX41Hzn1f8RzGz.webp?v=1790245554"
       }
     },
     {
@@ -1446,6 +1410,24 @@
       }
     },
     {
+      "id": "SV8a-218",
+      "name": "トドロクツキex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 2200,
+        "buyPrice": 1700,
+        "image": "https://www.hareruya2.com/cdn/shop/files/4k5X9SVs7u5jpdfy5TesLFkt5Hfq7BDanvBElbWu.webp?v=1796360668"
+      },
+      "after": {
+        "nowPrice": 2200,
+        "buyPrice": 1700,
+        "image": "https://www.hareruya2.com/cdn/shop/files/4k5X9SVs7u5jpdfy5TesLFkt5Hfq7BDanvBElbWu.webp?v=1796360668"
+      }
+    },
+    {
       "id": "PKM-10265831244096",
       "name": "ジラーチex",
       "ok": true,
@@ -1464,21 +1446,21 @@
       }
     },
     {
-      "id": "SV8a-218",
-      "name": "トドロクツキex",
+      "id": "PKM-15550348034368",
+      "name": "マキシの熱血",
       "ok": true,
-      "successfulSources": 2,
+      "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 2200,
-        "buyPrice": 1700,
-        "image": "https://www.hareruya2.com/cdn/shop/files/4k5X9SVs7u5jpdfy5TesLFkt5Hfq7BDanvBElbWu.webp?v=1796360668"
+        "nowPrice": 2100,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
       },
       "after": {
-        "nowPrice": 2200,
-        "buyPrice": 1700,
-        "image": "https://www.hareruya2.com/cdn/shop/files/4k5X9SVs7u5jpdfy5TesLFkt5Hfq7BDanvBElbWu.webp?v=1796360668"
+        "nowPrice": 2100,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/79sQgHKRRY4FAuzcHpJ8cvSE5HFNZB1jrI5sgb08.webp?v=1796264698"
       }
     },
     {
@@ -1500,24 +1482,6 @@
       }
     },
     {
-      "id": "S12a-216",
-      "name": "ネオラントV",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 1900,
-        "buyPrice": 1300,
-        "image": "https://www.hareruya2.com/cdn/shop/products/vsar216172s12a-2-4738272.jpg?v=1784197387"
-      },
-      "after": {
-        "nowPrice": 1900,
-        "buyPrice": 1300,
-        "image": "https://www.hareruya2.com/cdn/shop/products/vsar216172s12a-2-4738272.jpg?v=1784197387"
-      }
-    },
-    {
       "id": "S12a-220",
       "name": "ゼラオラVSTAR",
       "ok": true,
@@ -1536,21 +1500,39 @@
       }
     },
     {
-      "id": "SV8a-207",
-      "name": "イルカマンex",
+      "id": "S12a-216",
+      "name": "ネオラントV",
       "ok": true,
       "successfulSources": 2,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 1600,
-        "buyPrice": 900,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar207187sv8a-8073514.webp?v=1781516468"
+        "nowPrice": 1900,
+        "buyPrice": 1300,
+        "image": "https://www.hareruya2.com/cdn/shop/products/vsar216172s12a-2-4738272.jpg?v=1784197387"
       },
       "after": {
-        "nowPrice": 1600,
-        "buyPrice": 900,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar207187sv8a-8073514.webp?v=1781516468"
+        "nowPrice": 1900,
+        "buyPrice": 1300,
+        "image": "https://www.hareruya2.com/cdn/shop/products/vsar216172s12a-2-4738272.jpg?v=1784197387"
+      }
+    },
+    {
+      "id": "SV4a-354",
+      "name": "ボタン",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 1900,
+        "buyPrice": 1500,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sar354190sv4a-2-6176353.jpg?v=1784190367"
+      },
+      "after": {
+        "nowPrice": 1900,
+        "buyPrice": 1500,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sar354190sv4a-2-6176353.jpg?v=1784190367"
       }
     },
     {
@@ -1572,21 +1554,21 @@
       }
     },
     {
-      "id": "PKM-10135645290816",
-      "name": "メガゼラオラex",
+      "id": "PKM-10135645421888",
+      "name": "メガシャンデラex",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 1600,
+        "nowPrice": 1700,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar112081m5-4444559.webp?v=1781503452"
+        "image": "https://www.hareruya2.com/cdn/shop/files/xoGVouNHmmJAKUdqtxhPTMgVvomCoe5klDeGDdO9.webp?v=1796265141"
       },
       "after": {
-        "nowPrice": 1600,
+        "nowPrice": 1700,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar112081m5-4444559.webp?v=1781503452"
+        "image": "https://www.hareruya2.com/cdn/shop/files/xoGVouNHmmJAKUdqtxhPTMgVvomCoe5klDeGDdO9.webp?v=1796265141"
       }
     },
     {
@@ -1605,6 +1587,24 @@
         "nowPrice": 1700,
         "buyPrice": 1300,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar088066sv4m-2-7991755.jpg?v=1784189293"
+      }
+    },
+    {
+      "id": "PKM-10135645290816",
+      "name": "メガゼラオラex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 1600,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar112081m5-4444559.webp?v=1781503452"
+      },
+      "after": {
+        "nowPrice": 1600,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar112081m5-4444559.webp?v=1781503452"
       }
     },
     {
@@ -1644,21 +1644,21 @@
       }
     },
     {
-      "id": "PKM-10135645421888",
-      "name": "メガシャンデラex",
+      "id": "SV8a-207",
+      "name": "イルカマンex",
       "ok": true,
-      "successfulSources": 1,
-      "changed": false,
+      "successfulSources": 2,
+      "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 1700,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/xoGVouNHmmJAKUdqtxhPTMgVvomCoe5klDeGDdO9.webp?v=1796265141"
+        "nowPrice": 1600,
+        "buyPrice": 900,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar207187sv8a-8073514.webp?v=1781516468"
       },
       "after": {
-        "nowPrice": 1700,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/xoGVouNHmmJAKUdqtxhPTMgVvomCoe5klDeGDdO9.webp?v=1796265141"
+        "nowPrice": 1600,
+        "buyPrice": 850,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar207187sv8a-8073514.webp?v=1781516468"
       }
     },
     {
@@ -1698,39 +1698,21 @@
       }
     },
     {
-      "id": "PKM-15550347215168",
-      "name": "シンボラーex",
+      "id": "PKM-10218576380224",
+      "name": "ヒガナの信頼",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 950,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/qQLgoNU8GNXpLHwvg3frPsf5t9xniTvNI8K7amyA.webp?v=1796264686"
-      },
-      "after": {
-        "nowPrice": 950,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/qQLgoNU8GNXpLHwvg3frPsf5t9xniTvNI8K7amyA.webp?v=1796264686"
-      }
-    },
-    {
-      "id": "SV7a-088",
-      "name": "ブリジュラスex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
         "nowPrice": 1300,
-        "buyPrice": 1000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar088064sv7a-3368822.jpg?v=1781521515"
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/qtbqRUidTB9QDqn8QHETSUGtwzzIJy1ct0rtKTBQ.webp?v=1796264957"
       },
       "after": {
         "nowPrice": 1300,
-        "buyPrice": 1000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar088064sv7a-3368822.jpg?v=1781521515"
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/qtbqRUidTB9QDqn8QHETSUGtwzzIJy1ct0rtKTBQ.webp?v=1796264957"
       }
     },
     {
@@ -1752,6 +1734,24 @@
       }
     },
     {
+      "id": "SV7a-088",
+      "name": "ブリジュラスex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 1300,
+        "buyPrice": 1000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar088064sv7a-3368822.jpg?v=1781521515"
+      },
+      "after": {
+        "nowPrice": 1300,
+        "buyPrice": 1000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar088064sv7a-3368822.jpg?v=1781521515"
+      }
+    },
+    {
       "id": "SV8a-221",
       "name": "ドラパルトex",
       "ok": true,
@@ -1767,24 +1767,6 @@
         "nowPrice": 1300,
         "buyPrice": 1000,
         "image": "https://www.hareruya2.com/cdn/shop/files/exsar221187sv8a-3474396.webp?v=1781516467"
-      }
-    },
-    {
-      "id": "PKM-10218576380224",
-      "name": "ヒガナの信頼",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 1300,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/qtbqRUidTB9QDqn8QHETSUGtwzzIJy1ct0rtKTBQ.webp?v=1796264957"
-      },
-      "after": {
-        "nowPrice": 1300,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/qtbqRUidTB9QDqn8QHETSUGtwzzIJy1ct0rtKTBQ.webp?v=1796264957"
       }
     },
     {
@@ -1810,10 +1792,10 @@
       "name": "ゲッコウガex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 1000,
+        "nowPrice": 1100,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/dT8hxvCdlO1EuhI2Le2QX6oloUBaMuVlwjf3Wrc2.webp?v=1790245558"
       },
@@ -1842,57 +1824,57 @@
       }
     },
     {
-      "id": "SV8a-222",
-      "name": "タケルライコex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 800,
-        "buyPrice": 400,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ppbSUpV5Im7Ry4XcFOHES5OhAfizDV3Pq8q3Xz3O.webp?v=1796363846"
-      },
-      "after": {
-        "nowPrice": 800,
-        "buyPrice": 400,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ppbSUpV5Im7Ry4XcFOHES5OhAfizDV3Pq8q3Xz3O.webp?v=1796363846"
-      }
-    },
-    {
-      "id": "PKM-10265831309632",
-      "name": "ホゲータex",
+      "id": "PKM-10218576249152",
+      "name": "メガゴルーグex",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 750,
+        "nowPrice": 950,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/8Cu7QeFMwUpQNQ7VYpt3LuDC9hKVrj9HbRmLl3X3.webp?v=1790245542"
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar109076m6-2-5724998.webp?v=1786944607"
       },
       "after": {
-        "nowPrice": 750,
+        "nowPrice": 950,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/8Cu7QeFMwUpQNQ7VYpt3LuDC9hKVrj9HbRmLl3X3.webp?v=1790245542"
+        "image": "https://www.hareruya2.com/cdn/shop/files/exsar109076m6-2-5724998.webp?v=1786944607"
       }
     },
     {
-      "id": "SV3-137",
-      "name": "オモダカ",
+      "id": "PKM-15550347215168",
+      "name": "シンボラーex",
       "ok": true,
-      "successfulSources": 2,
+      "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 850,
-        "buyPrice": 650,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sar137108sv3-2-6854145.jpg?v=1784192410"
+        "nowPrice": 950,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/qQLgoNU8GNXpLHwvg3frPsf5t9xniTvNI8K7amyA.webp?v=1796264686"
       },
       "after": {
-        "nowPrice": 850,
-        "buyPrice": 650,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sar137108sv3-2-6854145.jpg?v=1784192410"
+        "nowPrice": 950,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/qQLgoNU8GNXpLHwvg3frPsf5t9xniTvNI8K7amyA.webp?v=1796264686"
+      }
+    },
+    {
+      "id": "PKM-10265831407936",
+      "name": "ボーマンダex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 900,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/VHh7R26qkQBlpO0Gvwm5AI2i2pNm6fM6SV3GzGv7.webp?v=1790245554"
+      },
+      "after": {
+        "nowPrice": 900,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/VHh7R26qkQBlpO0Gvwm5AI2i2pNm6fM6SV3GzGv7.webp?v=1790245554"
       }
     },
     {
@@ -1914,21 +1896,21 @@
       }
     },
     {
-      "id": "PKM-10218576249152",
-      "name": "メガゴルーグex",
+      "id": "SV3-137",
+      "name": "オモダカ",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 950,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar109076m6-2-5724998.webp?v=1786944607"
+        "nowPrice": 850,
+        "buyPrice": 650,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sar137108sv3-2-6854145.jpg?v=1784192410"
       },
       "after": {
-        "nowPrice": 950,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/exsar109076m6-2-5724998.webp?v=1786944607"
+        "nowPrice": 850,
+        "buyPrice": 650,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sar137108sv3-2-6854145.jpg?v=1784192410"
       }
     },
     {
@@ -1950,21 +1932,21 @@
       }
     },
     {
-      "id": "PKM-10265831407936",
-      "name": "ボーマンダex",
+      "id": "PKM-10218576576832",
+      "name": "ギリー",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 850,
+        "nowPrice": 800,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/VHh7R26qkQBlpO0Gvwm5AI2i2pNm6fM6SV3GzGv7.webp?v=1790245554"
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/YkoCKgTNlchAkiBHf0zvqsumuTx6tALCfMT8uA98.webp?v=1796264953"
       },
       "after": {
-        "nowPrice": 850,
+        "nowPrice": 800,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/VHh7R26qkQBlpO0Gvwm5AI2i2pNm6fM6SV3GzGv7.webp?v=1790245554"
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/YkoCKgTNlchAkiBHf0zvqsumuTx6tALCfMT8uA98.webp?v=1796264953"
       }
     },
     {
@@ -1986,21 +1968,21 @@
       }
     },
     {
-      "id": "SV8a-210",
-      "name": "テツノカイナex",
+      "id": "SV8a-222",
+      "name": "タケルライコex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 750,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/Cvab9xycQ0cd7etuBzr1pzBp48lBFHAjw3YpmLrg.webp?v=1796363567"
+        "nowPrice": 800,
+        "buyPrice": 400,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ppbSUpV5Im7Ry4XcFOHES5OhAfizDV3Pq8q3Xz3O.webp?v=1796363846"
       },
       "after": {
-        "nowPrice": 750,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/Cvab9xycQ0cd7etuBzr1pzBp48lBFHAjw3YpmLrg.webp?v=1796363567"
+        "nowPrice": 800,
+        "buyPrice": 400,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ppbSUpV5Im7Ry4XcFOHES5OhAfizDV3Pq8q3Xz3O.webp?v=1796363846"
       }
     },
     {
@@ -2022,8 +2004,8 @@
       }
     },
     {
-      "id": "PKM-10218576576832",
-      "name": "ギリー",
+      "id": "PKM-10265831309632",
+      "name": "ホゲータex",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
@@ -2031,12 +2013,48 @@
       "before": {
         "nowPrice": 750,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/YkoCKgTNlchAkiBHf0zvqsumuTx6tALCfMT8uA98.webp?v=1796264953"
+        "image": "https://www.hareruya2.com/cdn/shop/files/8Cu7QeFMwUpQNQ7VYpt3LuDC9hKVrj9HbRmLl3X3.webp?v=1790245542"
       },
       "after": {
         "nowPrice": 750,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/YkoCKgTNlchAkiBHf0zvqsumuTx6tALCfMT8uA98.webp?v=1796264953"
+        "image": "https://www.hareruya2.com/cdn/shop/files/8Cu7QeFMwUpQNQ7VYpt3LuDC9hKVrj9HbRmLl3X3.webp?v=1790245542"
+      }
+    },
+    {
+      "id": "SV8a-210",
+      "name": "テツノカイナex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 750,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Cvab9xycQ0cd7etuBzr1pzBp48lBFHAjw3YpmLrg.webp?v=1796363567"
+      },
+      "after": {
+        "nowPrice": 750,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Cvab9xycQ0cd7etuBzr1pzBp48lBFHAjw3YpmLrg.webp?v=1796363567"
+      }
+    },
+    {
+      "id": "PKM-10218575921472",
+      "name": "メガグソクムシャex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 700,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zA0Zp6kGttIirxdpISkQq5am6BqYmyFU9n9VbPHx.webp?v=1796264878"
+      },
+      "after": {
+        "nowPrice": 700,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/zA0Zp6kGttIirxdpISkQq5am6BqYmyFU9n9VbPHx.webp?v=1796264878"
       }
     },
     {
@@ -2076,24 +2094,6 @@
       }
     },
     {
-      "id": "PKM-10218575921472",
-      "name": "メガグソクムシャex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 600,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/zA0Zp6kGttIirxdpISkQq5am6BqYmyFU9n9VbPHx.webp?v=1796264878"
-      },
-      "after": {
-        "nowPrice": 600,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/zA0Zp6kGttIirxdpISkQq5am6BqYmyFU9n9VbPHx.webp?v=1796264878"
-      }
-    },
-    {
       "id": "SV8a-204",
       "name": "オーガポン かまどのめんex",
       "ok": true,
@@ -2116,7 +2116,7 @@
       "name": "オーガポン いどのめんex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 650,
@@ -2124,8 +2124,8 @@
         "image": "https://www.hareruya2.com/cdn/shop/files/Zc1oK12qOKr8WXMiZUsRLmRLfqMxT1OVtscQ3UMd.webp?v=1796360235"
       },
       "after": {
-        "nowPrice": 650,
-        "buyPrice": 400,
+        "nowPrice": 700,
+        "buyPrice": 450,
         "image": "https://www.hareruya2.com/cdn/shop/files/Zc1oK12qOKr8WXMiZUsRLmRLfqMxT1OVtscQ3UMd.webp?v=1796360235"
       }
     },
@@ -2134,7 +2134,7 @@
       "name": "オーガポン いしずえのめんex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 600,
@@ -2142,7 +2142,7 @@
         "image": "https://www.hareruya2.com/cdn/shop/files/6TGtx5Sr3P6KKkJJKpmoetEbpm0NBiP7EuX37zkU.webp?v=1796360591"
       },
       "after": {
-        "nowPrice": 600,
+        "nowPrice": 650,
         "buyPrice": 450,
         "image": "https://www.hareruya2.com/cdn/shop/files/6TGtx5Sr3P6KKkJJKpmoetEbpm0NBiP7EuX37zkU.webp?v=1796360591"
       }
@@ -2152,7 +2152,7 @@
       "name": "テラパゴスex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 600,
@@ -2160,8 +2160,8 @@
         "image": "https://www.hareruya2.com/cdn/shop/files/vE2nWzCVXbZZarjRkvPkvdCpEO7x5aTn4ugYiKYC.webp?v=1796577093"
       },
       "after": {
-        "nowPrice": 600,
-        "buyPrice": 250,
+        "nowPrice": 650,
+        "buyPrice": 300,
         "image": "https://www.hareruya2.com/cdn/shop/files/vE2nWzCVXbZZarjRkvPkvdCpEO7x5aTn4ugYiKYC.webp?v=1796577093"
       }
     },
@@ -2256,24 +2256,6 @@
       }
     },
     {
-      "id": "PKM-10218576642368",
-      "name": "メガレックウザex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 58000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/CsZw8RB9aasWOh6wpl3Z3tnhTqbT0vyoO59xTUVv.webp?v=1796642790"
-      },
-      "after": {
-        "nowPrice": 58000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/CsZw8RB9aasWOh6wpl3Z3tnhTqbT0vyoO59xTUVv.webp?v=1796642790"
-      }
-    },
-    {
       "id": "PKM-9016125653312",
       "name": "ピカチュウ&ゼクロムGX",
       "ok": true,
@@ -2292,21 +2274,21 @@
       }
     },
     {
-      "id": "PKM-15598892024128",
-      "name": "まんたんのくすり",
+      "id": "PKM-10218576642368",
+      "name": "メガレックウザex",
       "ok": true,
       "successfulSources": 1,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 48000,
+        "nowPrice": 58000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/OwVeDsq3UQ5gNCR1rIwOA8euiLTJacSU9qdWrqCu.jpg?v=1796648357"
+        "image": "https://www.hareruya2.com/cdn/shop/files/CsZw8RB9aasWOh6wpl3Z3tnhTqbT0vyoO59xTUVv.webp?v=1796642790"
       },
       "after": {
-        "nowPrice": 48000,
+        "nowPrice": 55000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/OwVeDsq3UQ5gNCR1rIwOA8euiLTJacSU9qdWrqCu.jpg?v=1796648357"
+        "image": "https://www.hareruya2.com/cdn/shop/files/CsZw8RB9aasWOh6wpl3Z3tnhTqbT0vyoO59xTUVv.webp?v=1796642790"
       }
     },
     {
@@ -2343,6 +2325,24 @@
         "nowPrice": 49000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxur220173sm12a-2-5342003.jpg?v=1784213591"
+      }
+    },
+    {
+      "id": "PKM-15598892024128",
+      "name": "まんたんのくすり",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 48000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/OwVeDsq3UQ5gNCR1rIwOA8euiLTJacSU9qdWrqCu.jpg?v=1796648357"
+      },
+      "after": {
+        "nowPrice": 48000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/OwVeDsq3UQ5gNCR1rIwOA8euiLTJacSU9qdWrqCu.jpg?v=1796648357"
       }
     },
     {
@@ -2440,7 +2440,7 @@
       "name": "メガダークライex",
       "ok": true,
       "successfulSources": 1,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 32000,
@@ -2448,7 +2448,7 @@
         "image": "https://www.hareruya2.com/cdn/shop/files/B7L43X8MrDcYhSOzxB5sizjSZaIDUKC6RnXm7sDQ.webp?v=1796642782"
       },
       "after": {
-        "nowPrice": 32000,
+        "nowPrice": 28000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/B7L43X8MrDcYhSOzxB5sizjSZaIDUKC6RnXm7sDQ.webp?v=1796642782"
       }
@@ -2512,7 +2512,7 @@
       "name": "MヘラクロスEX",
       "ok": true,
       "successfulSources": 1,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 24000,
@@ -2522,25 +2522,7 @@
       "after": {
         "nowPrice": 24000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mexur104096xy3-9151162.jpg?v=1796372228"
-      }
-    },
-    {
-      "id": "PKM-9016127357248",
-      "name": "ガブリアス&ギラティナGX",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 24000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxur225173sm12a-2-8973779.jpg?v=1784213590"
-      },
-      "after": {
-        "nowPrice": 24000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxur225173sm12a-2-8973779.jpg?v=1784213590"
+        "image": "https://www.hareruya2.com/cdn/shop/files/VERh29KURwElsHuqhihAwWSifuEdNoZkQxH6sgxA.jpg?v=1796648316"
       }
     },
     {
@@ -2562,21 +2544,21 @@
       }
     },
     {
-      "id": "PKM-15599025881408",
-      "name": "ミュウ",
+      "id": "PKM-9016127357248",
+      "name": "ガブリアス&ギラティナGX",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 20000,
+        "nowPrice": 24000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/ur030028s8a-3079226.jpg?v=1796372287"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxur225173sm12a-2-8973779.jpg?v=1784213590"
       },
       "after": {
-        "nowPrice": 19000,
+        "nowPrice": 24000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/ur030028s8a-3079226.jpg?v=1796372287"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxur225173sm12a-2-8973779.jpg?v=1784213590"
       }
     },
     {
@@ -2584,10 +2566,10 @@
       "name": "クラッシュハンマー",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 22000,
+        "nowPrice": 23000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur076066sm5m-2-7368391.jpg?v=1784222421"
       },
@@ -2616,6 +2598,24 @@
       }
     },
     {
+      "id": "PKM-15599025881408",
+      "name": "ミュウ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 19000,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/ur030028s8a-3079226.jpg?v=1796372287"
+      },
+      "after": {
+        "nowPrice": 19000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/aouYAgT4nDgWGsb2YVsNnQxnbsj2BNF0Au0cLSU6.jpg?v=1796648376"
+      }
+    },
+    {
       "id": "S12a-262",
       "name": "アルセウスVSTAR",
       "ok": true,
@@ -2634,21 +2634,21 @@
       }
     },
     {
-      "id": "PKM-15598859419968",
-      "name": "MライボルトEX",
+      "id": "PKM-9015732633920",
+      "name": "基本水エネルギー",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 16000,
+        "nowPrice": 18000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mexur096088xy4-8334038.jpg?v=1796372708"
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4a-2-1264455.jpg?v=1784224452"
       },
       "after": {
-        "nowPrice": 16000,
+        "nowPrice": 18000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mexur096088xy4-8334038.jpg?v=1796372708"
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4a-2-1264455.jpg?v=1784224452"
       }
     },
     {
@@ -2667,6 +2667,24 @@
         "nowPrice": 17000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxur223173sm12a-2-7582437.jpg?v=1784213591"
+      }
+    },
+    {
+      "id": "PKM-15598859419968",
+      "name": "MライボルトEX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 16000,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mexur096088xy4-8334038.jpg?v=1796372708"
+      },
+      "after": {
+        "nowPrice": 16000,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mexur096088xy4-8334038.jpg?v=1796372708"
       }
     },
     {
@@ -2706,24 +2724,6 @@
       }
     },
     {
-      "id": "PKM-9015732633920",
-      "name": "基本水エネルギー",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 17000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4a-2-1264455.jpg?v=1784224452"
-      },
-      "after": {
-        "nowPrice": 18000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4a-2-1264455.jpg?v=1784224452"
-      }
-    },
-    {
       "id": "PKM-15599141257536",
       "name": "ダイブボール",
       "ok": true,
@@ -2739,6 +2739,24 @@
         "nowPrice": 14000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/THBNVsujWtvO3ztNwdrba0XwEl0V9ob09XEvhu54.jpg?v=1796648311"
+      }
+    },
+    {
+      "id": "PKM-9015688659264",
+      "name": "基本雷エネルギー",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 14000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm2k-2-6762526.jpg?v=1784226369"
+      },
+      "after": {
+        "nowPrice": 14000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm2k-2-6762526.jpg?v=1784226369"
       }
     },
     {
@@ -2778,6 +2796,24 @@
       }
     },
     {
+      "id": "PKM-9015759307072",
+      "name": "基本フェアリーエネルギー",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 12000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur064051sm3n-2-1635706.jpg?v=1784222954"
+      },
+      "after": {
+        "nowPrice": 12000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur064051sm3n-2-1635706.jpg?v=1784222954"
+      }
+    },
+    {
       "id": "PKM-9015854596416",
       "name": "ポケギア3.0",
       "ok": true,
@@ -2814,24 +2850,6 @@
       }
     },
     {
-      "id": "PKM-9015688659264",
-      "name": "基本雷エネルギー",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm2k-2-6762526.jpg?v=1784226369"
-      },
-      "after": {
-        "nowPrice": 14000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm2k-2-6762526.jpg?v=1784226369"
-      }
-    },
-    {
       "id": "PKM-9015699702080",
       "name": "基本草エネルギー",
       "ok": true,
@@ -2847,24 +2865,6 @@
         "nowPrice": 11000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur068051sm1p-2-2275002.jpg?v=1784225951"
-      }
-    },
-    {
-      "id": "PKM-9015765926208",
-      "name": "レインボーエネルギー",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 10000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur086066sm6b-2-7734900.jpg?v=1784222593"
-      },
-      "after": {
-        "nowPrice": 10000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur086066sm6b-2-7734900.jpg?v=1784222593"
       }
     },
     {
@@ -2886,21 +2886,21 @@
       }
     },
     {
-      "id": "PKM-15598914371904",
-      "name": "レックウザVMAX",
+      "id": "PKM-9015765926208",
+      "name": "レインボーエネルギー",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 9000,
+        "nowPrice": 10000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vmaxur284184s8b-9851097.jpg?v=1796372288"
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur086066sm6b-2-7734900.jpg?v=1784222593"
       },
       "after": {
-        "nowPrice": 8500,
+        "nowPrice": 10000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vmaxur284184s8b-9851097.jpg?v=1796372288"
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur086066sm6b-2-7734900.jpg?v=1784222593"
       }
     },
     {
@@ -2926,7 +2926,7 @@
       "name": "リザードンex",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 9400,
@@ -2935,7 +2935,7 @@
       },
       "after": {
         "nowPrice": 9400,
-        "buyPrice": 6700,
+        "buyPrice": 7000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exur139108sv3-2-8578502.jpg?v=1784192410"
       }
     },
@@ -2994,24 +2994,6 @@
       }
     },
     {
-      "id": "PKM-9015759307072",
-      "name": "基本フェアリーエネルギー",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 9500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur064051sm3n-2-1635706.jpg?v=1784222954"
-      },
-      "after": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur064051sm3n-2-1635706.jpg?v=1784222954"
-      }
-    },
-    {
       "id": "PKM-9015811080512",
       "name": "カプ・テテフGX",
       "ok": true,
@@ -3027,6 +3009,24 @@
         "nowPrice": 9000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxur247150sm8b-2-6520481.jpg?v=1784220427"
+      }
+    },
+    {
+      "id": "PKM-15598914371904",
+      "name": "レックウザVMAX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 8500,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/vmaxur284184s8b-9851097.jpg?v=1796372288"
+      },
+      "after": {
+        "nowPrice": 8500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/Ke87o3eOpF07ISbrt9cLttBN3Ou0WexjmJsjdNRt.jpg?v=1796648399"
       }
     },
     {
@@ -3048,6 +3048,24 @@
       }
     },
     {
+      "id": "PKM-9015732142400",
+      "name": "カウンターエネルギー",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 8000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur061050sm4a-2-8417329.jpg?v=1784224453"
+      },
+      "after": {
+        "nowPrice": 8000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur061050sm4a-2-8417329.jpg?v=1784224453"
+      }
+    },
+    {
       "id": "PKM-9015811113280",
       "name": "ルナアーラGX",
       "ok": true,
@@ -3063,6 +3081,24 @@
         "nowPrice": 8000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxur248150sm8b-2-1008470.jpg?v=1784220427"
+      }
+    },
+    {
+      "id": "PKM-9062746390848",
+      "name": "基本鋼エネルギー",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 8000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4s-2140550.jpg?v=1781543892"
+      },
+      "after": {
+        "nowPrice": 8000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4s-2140550.jpg?v=1781543892"
       }
     },
     {
@@ -3084,42 +3120,6 @@
       }
     },
     {
-      "id": "PKM-9015732142400",
-      "name": "カウンターエネルギー",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 8000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur061050sm4a-2-8417329.jpg?v=1784224453"
-      },
-      "after": {
-        "nowPrice": 8000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur061050sm4a-2-8417329.jpg?v=1784224453"
-      }
-    },
-    {
-      "id": "SV2a-208",
-      "name": "ミュウex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 7500,
-        "buyPrice": 4600,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exur208165sv2a-2-8163306.jpg?v=1784189471"
-      },
-      "after": {
-        "nowPrice": 7500,
-        "buyPrice": 4600,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exur208165sv2a-2-8163306.jpg?v=1784189471"
-      }
-    },
-    {
       "id": "PKM-9015694754112",
       "name": "基本闘エネルギー",
       "ok": true,
@@ -3138,21 +3138,21 @@
       }
     },
     {
-      "id": "PKM-9062746390848",
-      "name": "基本鋼エネルギー",
+      "id": "SV2a-208",
+      "name": "ミュウex",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 7500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4s-2140550.jpg?v=1781543892"
+        "buyPrice": 4600,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exur208165sv2a-2-8163306.jpg?v=1784189471"
       },
       "after": {
-        "nowPrice": 8000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur062050sm4s-2140550.jpg?v=1781543892"
+        "nowPrice": 7500,
+        "buyPrice": 5000,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exur208165sv2a-2-8163306.jpg?v=1784189471"
       }
     },
     {
@@ -3174,24 +3174,6 @@
       }
     },
     {
-      "id": "SV8a-236",
-      "name": "ピカチュウex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 6200,
-        "buyPrice": 4000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/lR3sGtyurTsudZ2vnjpgYaxOJlrdXhIpOGBKFem0.webp?v=1796577058"
-      },
-      "after": {
-        "nowPrice": 6200,
-        "buyPrice": 4000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/lR3sGtyurTsudZ2vnjpgYaxOJlrdXhIpOGBKFem0.webp?v=1796577058"
-      }
-    },
-    {
       "id": "PKM-9015694655808",
       "name": "アクアパッチ",
       "ok": true,
@@ -3207,6 +3189,24 @@
         "nowPrice": 6200,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur060050sm2l-2-9258335.jpg?v=1784226129"
+      }
+    },
+    {
+      "id": "SV8a-236",
+      "name": "ピカチュウex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 6200,
+        "buyPrice": 4000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/lR3sGtyurTsudZ2vnjpgYaxOJlrdXhIpOGBKFem0.webp?v=1796577058"
+      },
+      "after": {
+        "nowPrice": 6200,
+        "buyPrice": 4000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/lR3sGtyurTsudZ2vnjpgYaxOJlrdXhIpOGBKFem0.webp?v=1796577058"
       }
     },
     {
@@ -3246,24 +3246,6 @@
       }
     },
     {
-      "id": "PKM-10265831145792",
-      "name": "ミュウex",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 4700,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ACu1O2ema2S9WQGKlZKUm3gyloSut4hMGL7CAicJ.webp?v=1790245572"
-      },
-      "after": {
-        "nowPrice": 4700,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/ACu1O2ema2S9WQGKlZKUm3gyloSut4hMGL7CAicJ.webp?v=1790245572"
-      }
-    },
-    {
       "id": "PKM-9015758586176",
       "name": "スーパーポケモン回収",
       "ok": true,
@@ -3282,24 +3264,6 @@
       }
     },
     {
-      "id": "PKM-9015839555904",
-      "name": "ポケモン通信",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 4500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur116095sm9-2-5626560.jpg?v=1784218629"
-      },
-      "after": {
-        "nowPrice": 4500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur116095sm9-2-5626560.jpg?v=1784218629"
-      }
-    },
-    {
       "id": "PKM-9016061428032",
       "name": "リーリエのピッピ人形",
       "ok": true,
@@ -3315,6 +3279,24 @@
         "nowPrice": 5000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur074049sm11b-2-2677404.jpg?v=1784214189"
+      }
+    },
+    {
+      "id": "PKM-10265831145792",
+      "name": "ミュウex",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": true,
+      "notes": [],
+      "before": {
+        "nowPrice": 4700,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ACu1O2ema2S9WQGKlZKUm3gyloSut4hMGL7CAicJ.webp?v=1790245572"
+      },
+      "after": {
+        "nowPrice": 4500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/ACu1O2ema2S9WQGKlZKUm3gyloSut4hMGL7CAicJ.webp?v=1790245572"
       }
     },
     {
@@ -3354,21 +3336,21 @@
       }
     },
     {
-      "id": "SV4K-095",
-      "name": "基本悪エネルギー",
+      "id": "PKM-9015839555904",
+      "name": "ポケモン通信",
       "ok": true,
-      "successfulSources": 2,
-      "changed": true,
+      "successfulSources": 1,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4200,
-        "buyPrice": 3100,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur095066sv4k-2-6428175.jpg?v=1784188629"
+        "nowPrice": 4500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur116095sm9-2-5626560.jpg?v=1784218629"
       },
       "after": {
-        "nowPrice": 4000,
-        "buyPrice": 3100,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur095066sv4k-2-6428175.jpg?v=1784188629"
+        "nowPrice": 4500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur116095sm9-2-5626560.jpg?v=1784218629"
       }
     },
     {
@@ -3390,21 +3372,21 @@
       }
     },
     {
-      "id": "PKM-10265831375168",
-      "name": "ミュウツーex",
+      "id": "SV4K-095",
+      "name": "基本悪エネルギー",
       "ok": true,
-      "successfulSources": 1,
+      "successfulSources": 2,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 3600,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/RyzzeQgOXJjsS4G4cbEn9x0zJgek8TDUKDI995fS.webp?v=1790245581"
+        "nowPrice": 4000,
+        "buyPrice": 3100,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur095066sv4k-2-6428175.jpg?v=1784188629"
       },
       "after": {
-        "nowPrice": 3600,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/RyzzeQgOXJjsS4G4cbEn9x0zJgek8TDUKDI995fS.webp?v=1790245581"
+        "nowPrice": 4000,
+        "buyPrice": 3100,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur095066sv4k-2-6428175.jpg?v=1784188629"
       }
     },
     {
@@ -3426,21 +3408,21 @@
       }
     },
     {
-      "id": "PKM-15598914437440",
-      "name": "ガラルニャイキング",
+      "id": "PKM-10265831375168",
+      "name": "ミュウツーex",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 3000,
+        "nowPrice": 3600,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/20cj6jOBW6lNoC7cVT8Q5QGFj8zvJHsMe1FvVZnR.jpg?v=1796648338"
+        "image": "https://www.hareruya2.com/cdn/shop/files/RyzzeQgOXJjsS4G4cbEn9x0zJgek8TDUKDI995fS.webp?v=1790245581"
       },
       "after": {
-        "nowPrice": 3000,
+        "nowPrice": 3600,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/20cj6jOBW6lNoC7cVT8Q5QGFj8zvJHsMe1FvVZnR.jpg?v=1796648338"
+        "image": "https://www.hareruya2.com/cdn/shop/files/RyzzeQgOXJjsS4G4cbEn9x0zJgek8TDUKDI995fS.webp?v=1790245581"
       }
     },
     {
@@ -3459,6 +3441,24 @@
         "nowPrice": 3300,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/xN8S36yOXivsZYfSAU6vsDgKj6HJzy4XO6douqud.jpg?v=1796648471"
+      }
+    },
+    {
+      "id": "PKM-15598914437440",
+      "name": "ガラルニャイキング",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 3000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/20cj6jOBW6lNoC7cVT8Q5QGFj8zvJHsMe1FvVZnR.jpg?v=1796648338"
+      },
+      "after": {
+        "nowPrice": 3000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/20cj6jOBW6lNoC7cVT8Q5QGFj8zvJHsMe1FvVZnR.jpg?v=1796648338"
       }
     },
     {
@@ -4038,42 +4038,6 @@
       }
     },
     {
-      "id": "SV4M-094",
-      "name": "カウンターキャッチャー",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 1300,
-        "buyPrice": 1000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/fSZZjbvNoPQIGBfnLAlg1IwZCRlICseM7ivfBsFp.jpg?v=1796648447"
-      },
-      "after": {
-        "nowPrice": 1300,
-        "buyPrice": 1000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/fSZZjbvNoPQIGBfnLAlg1IwZCRlICseM7ivfBsFp.jpg?v=1796648447"
-      }
-    },
-    {
-      "id": "SV7-135",
-      "name": "ゼロの大空洞",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 1300,
-        "buyPrice": 1000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/1VOYijOZP39qMLyqKpgBWYD5mzMSqulI8oRlU33A.webp?v=1721285457"
-      },
-      "after": {
-        "nowPrice": 1300,
-        "buyPrice": 1000,
-        "image": "https://www.hareruya2.com/cdn/shop/files/1VOYijOZP39qMLyqKpgBWYD5mzMSqulI8oRlU33A.webp?v=1721285457"
-      }
-    },
-    {
       "id": "PKM-9015814816064",
       "name": "カウンターゲイン",
       "ok": true,
@@ -4107,6 +4071,42 @@
         "nowPrice": 1300,
         "buyPrice": 900,
         "image": "https://www.hareruya2.com/cdn/shop/products/exur106078sv1v-2-1226258.jpg?v=1784195708"
+      }
+    },
+    {
+      "id": "SV4M-094",
+      "name": "カウンターキャッチャー",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 1300,
+        "buyPrice": 1000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/fSZZjbvNoPQIGBfnLAlg1IwZCRlICseM7ivfBsFp.jpg?v=1796648447"
+      },
+      "after": {
+        "nowPrice": 1300,
+        "buyPrice": 1000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/fSZZjbvNoPQIGBfnLAlg1IwZCRlICseM7ivfBsFp.jpg?v=1796648447"
+      }
+    },
+    {
+      "id": "SV7-135",
+      "name": "ゼロの大空洞",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 1300,
+        "buyPrice": 1000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/1VOYijOZP39qMLyqKpgBWYD5mzMSqulI8oRlU33A.webp?v=1721285457"
+      },
+      "after": {
+        "nowPrice": 1300,
+        "buyPrice": 1000,
+        "image": "https://www.hareruya2.com/cdn/shop/files/1VOYijOZP39qMLyqKpgBWYD5mzMSqulI8oRlU33A.webp?v=1721285457"
       }
     },
     {
@@ -4251,6 +4251,24 @@
         "nowPrice": 1000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur076066sm5s-2-8163729.jpg?v=1784222952"
+      }
+    },
+    {
+      "id": "PKM-9015835132224",
+      "name": "テンガン山",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 1000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur069054sm9b-2-8917405.jpg?v=1784219000"
+      },
+      "after": {
+        "nowPrice": 1000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/ur069054sm9b-2-8917405.jpg?v=1784219000"
       }
     },
     {
@@ -4503,24 +4521,6 @@
         "nowPrice": 750,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/ur068054sm9b-2-9974409.jpg?v=1784219000"
-      }
-    },
-    {
-      "id": "PKM-9015835132224",
-      "name": "テンガン山",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 750,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur069054sm9b-2-8917405.jpg?v=1784219000"
-      },
-      "after": {
-        "nowPrice": 1000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/ur069054sm9b-2-8917405.jpg?v=1784219000"
       }
     },
     {
@@ -5066,24 +5066,6 @@
       }
     },
     {
-      "id": "PKM-9015845617984",
-      "name": "ホウオウGX",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr210150sm8b-2-2859197.jpg?v=1784218390"
-      },
-      "after": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr210150sm8b-2-2859197.jpg?v=1784218390"
-      }
-    },
-    {
       "id": "PKM-9015845912896",
       "name": "レシラムGX",
       "ok": true,
@@ -5099,6 +5081,24 @@
         "nowPrice": 13000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxssr211150sm8b-2-5704541.jpg?v=1784218390"
+      }
+    },
+    {
+      "id": "PKM-9015845617984",
+      "name": "ホウオウGX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 12000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr210150sm8b-2-2859197.jpg?v=1784218390"
+      },
+      "after": {
+        "nowPrice": 12000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr210150sm8b-2-2859197.jpg?v=1784218390"
       }
     },
     {
@@ -5174,6 +5174,24 @@
       }
     },
     {
+      "id": "PKM-9015788339520",
+      "name": "チルタリスGX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 5500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr239150sm8b-2-3563348.jpg?v=1784221692"
+      },
+      "after": {
+        "nowPrice": 5500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr239150sm8b-2-3563348.jpg?v=1784221692"
+      }
+    },
+    {
       "id": "PKM-9015847125312",
       "name": "アローラキュウコンGX",
       "ok": true,
@@ -5192,42 +5210,6 @@
       }
     },
     {
-      "id": "PKM-9015788339520",
-      "name": "チルタリスGX",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 5000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr239150sm8b-2-3563348.jpg?v=1784221692"
-      },
-      "after": {
-        "nowPrice": 5500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr239150sm8b-2-3563348.jpg?v=1784221692"
-      }
-    },
-    {
-      "id": "PKM-9015858233664",
-      "name": "ゾロアークGX",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 4800,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr231150sm8b-2-2695230.jpg?v=1784217670"
-      },
-      "after": {
-        "nowPrice": 4500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr231150sm8b-2-2695230.jpg?v=1784217670"
-      }
-    },
-    {
       "id": "PKM-9015859380544",
       "name": "メタグロスGX",
       "ok": true,
@@ -5243,6 +5225,24 @@
         "nowPrice": 5000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxssr234150sm8b-2-6685354.jpg?v=1784217669"
+      }
+    },
+    {
+      "id": "PKM-9015858233664",
+      "name": "ゾロアークGX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 4500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr231150sm8b-2-2695230.jpg?v=1784217670"
+      },
+      "after": {
+        "nowPrice": 4500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxssr231150sm8b-2-2695230.jpg?v=1784217670"
       }
     },
     {
@@ -5408,24 +5408,6 @@
       }
     },
     {
-      "id": "SV4a-331",
-      "name": "リザードンex",
-      "ok": true,
-      "successfulSources": 2,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 2100,
-        "buyPrice": 1500,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exssr331190sv4a-2-7615282.jpg?v=1784188330"
-      },
-      "after": {
-        "nowPrice": 2100,
-        "buyPrice": 1500,
-        "image": "https://www.hareruya2.com/cdn/shop/products/exssr331190sv4a-2-7615282.jpg?v=1784188330"
-      }
-    },
-    {
       "id": "SV4a-327",
       "name": "ミュウex",
       "ok": true,
@@ -5441,6 +5423,24 @@
         "nowPrice": 2100,
         "buyPrice": 1400,
         "image": "https://www.hareruya2.com/cdn/shop/products/exssr327190sv4a-2-9477758.jpg?v=1784188332"
+      }
+    },
+    {
+      "id": "SV4a-331",
+      "name": "リザードンex",
+      "ok": true,
+      "successfulSources": 2,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 2100,
+        "buyPrice": 1500,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exssr331190sv4a-2-7615282.jpg?v=1784188330"
+      },
+      "after": {
+        "nowPrice": 2100,
+        "buyPrice": 1500,
+        "image": "https://www.hareruya2.com/cdn/shop/products/exssr331190sv4a-2-7615282.jpg?v=1784188330"
       }
     },
     {
@@ -5840,24 +5840,6 @@
       }
     },
     {
-      "id": "PKM-9015729652032",
-      "name": "ルザミーネ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 150000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm4a-2-5157701.jpg?v=1784224512"
-      },
-      "after": {
-        "nowPrice": 150000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm4a-2-5157701.jpg?v=1784224512"
-      }
-    },
-    {
       "id": "PKM-9015867572544",
       "name": "ファイヤー&サンダー&フリーザーGX:SA",
       "ok": true,
@@ -5873,6 +5855,24 @@
         "nowPrice": 160000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/Ky3Q2tDMMV1mnTNUF8U0EU6UfLYShK1yhgCJQgDD.jpg?v=1796648362"
+      }
+    },
+    {
+      "id": "PKM-9015729652032",
+      "name": "ルザミーネ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 150000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm4a-2-5157701.jpg?v=1784224512"
+      },
+      "after": {
+        "nowPrice": 150000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm4a-2-5157701.jpg?v=1784224512"
       }
     },
     {
@@ -6534,24 +6534,6 @@
       }
     },
     {
-      "id": "PKM-15599026536768",
-      "name": "AZ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 35000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/i8JRi3xS23h9DP2gX7MOxbefFdC6yWP8Gzn19GDJ.jpg?v=1796648334"
-      },
-      "after": {
-        "nowPrice": 35000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/i8JRi3xS23h9DP2gX7MOxbefFdC6yWP8Gzn19GDJ.jpg?v=1796648334"
-      }
-    },
-    {
       "id": "PKM-15599141355840",
       "name": "サカキの計画",
       "ok": true,
@@ -6585,24 +6567,6 @@
         "nowPrice": 37000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr102094sm11-2-6971396.jpg?v=1784216592"
-      }
-    },
-    {
-      "id": "PKM-9015694360896",
-      "name": "マオ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 35000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm2l-2-9434334.jpg?v=1784226129"
-      },
-      "after": {
-        "nowPrice": 35000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm2l-2-9434334.jpg?v=1784226129"
       }
     },
     {
@@ -6660,6 +6624,42 @@
       }
     },
     {
+      "id": "PKM-15599026536768",
+      "name": "AZ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 35000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/i8JRi3xS23h9DP2gX7MOxbefFdC6yWP8Gzn19GDJ.jpg?v=1796648334"
+      },
+      "after": {
+        "nowPrice": 35000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/i8JRi3xS23h9DP2gX7MOxbefFdC6yWP8Gzn19GDJ.jpg?v=1796648334"
+      }
+    },
+    {
+      "id": "PKM-9015694360896",
+      "name": "マオ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 35000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm2l-2-9434334.jpg?v=1784226129"
+      },
+      "after": {
+        "nowPrice": 35000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr055050sm2l-2-9434334.jpg?v=1784226129"
+      }
+    },
+    {
       "id": "PKM-9015843750208",
       "name": "ゲッコウガ&ゾロアークGX:SA",
       "ok": true,
@@ -6675,24 +6675,6 @@
         "nowPrice": 33000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr059055sm9a-2-2441404.jpg?v=1784218507"
-      }
-    },
-    {
-      "id": "PKM-15599141716288",
-      "name": "ポケモンだいすきクラブ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 30000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/WIrtCLGhXewAvWhLPE5nrLyjEBB0MD78WGrNn4jS.jpg?v=1796648353"
-      },
-      "after": {
-        "nowPrice": 30000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/WIrtCLGhXewAvWhLPE5nrLyjEBB0MD78WGrNn4jS.jpg?v=1796648353"
       }
     },
     {
@@ -6729,6 +6711,24 @@
         "nowPrice": 31000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsr097094sm11-2-4111277.jpg?v=1784216593"
+      }
+    },
+    {
+      "id": "PKM-15599141716288",
+      "name": "ポケモンだいすきクラブ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 30000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/WIrtCLGhXewAvWhLPE5nrLyjEBB0MD78WGrNn4jS.jpg?v=1796648353"
+      },
+      "after": {
+        "nowPrice": 30000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/WIrtCLGhXewAvWhLPE5nrLyjEBB0MD78WGrNn4jS.jpg?v=1796648353"
       }
     },
     {
@@ -6783,24 +6783,6 @@
         "nowPrice": 28000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsr075072sm3p-2-7140426.jpg?v=1784225233"
-      }
-    },
-    {
-      "id": "PKM-9015718019392",
-      "name": "ポケモンブリーダー",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 26000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr077072sm3p-2-6034008.jpg?v=1784225232"
-      },
-      "after": {
-        "nowPrice": 26000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr077072sm3p-2-6034008.jpg?v=1784225232"
       }
     },
     {
@@ -6932,6 +6914,24 @@
       }
     },
     {
+      "id": "PKM-9015718019392",
+      "name": "ポケモンブリーダー",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 26000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr077072sm3p-2-6034008.jpg?v=1784225232"
+      },
+      "after": {
+        "nowPrice": 26000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr077072sm3p-2-6034008.jpg?v=1784225232"
+      }
+    },
+    {
       "id": "PKM-9015756783936",
       "name": "グラジオ",
       "ok": true,
@@ -6954,7 +6954,7 @@
       "name": "リザードンV:SA",
       "ok": true,
       "successfulSources": 2,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 25000,
@@ -6963,62 +6963,8 @@
       },
       "after": {
         "nowPrice": 25000,
-        "buyPrice": 18000,
+        "buyPrice": 19000,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsasr103100s9-2-1538512.jpg?v=1784201233"
-      }
-    },
-    {
-      "id": "PKM-15599141454144",
-      "name": "フラダリの奥の手",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 22000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/FntXYZqtpsvZUs4aBkR8aa6k3bB6BmMEnvJA4y2Q.jpg?v=1796648394"
-      },
-      "after": {
-        "nowPrice": 22000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/FntXYZqtpsvZUs4aBkR8aa6k3bB6BmMEnvJA4y2Q.jpg?v=1796648394"
-      }
-    },
-    {
-      "id": "PKM-9015758094656",
-      "name": "ナタネ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 22000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/IsAP9VYjTwlBa34UO4jAM2njy5AFfh6rlNGthqW7.jpg?v=1796648401"
-      },
-      "after": {
-        "nowPrice": 22000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/IsAP9VYjTwlBa34UO4jAM2njy5AFfh6rlNGthqW7.jpg?v=1796648401"
-      }
-    },
-    {
-      "id": "PKM-15599142273344",
-      "name": "アクロマ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 22000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/4AaKFvhjLqtMt3FTErqNwRvIb6UeZWhx44oil7tT.jpg?v=1796648740"
-      },
-      "after": {
-        "nowPrice": 22000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/4AaKFvhjLqtMt3FTErqNwRvIb6UeZWhx44oil7tT.jpg?v=1796648740"
       }
     },
     {
@@ -7040,6 +6986,60 @@
       }
     },
     {
+      "id": "PKM-15599141454144",
+      "name": "フラダリの奥の手",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 22000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/FntXYZqtpsvZUs4aBkR8aa6k3bB6BmMEnvJA4y2Q.jpg?v=1796648394"
+      },
+      "after": {
+        "nowPrice": 22000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/FntXYZqtpsvZUs4aBkR8aa6k3bB6BmMEnvJA4y2Q.jpg?v=1796648394"
+      }
+    },
+    {
+      "id": "PKM-15599142273344",
+      "name": "アクロマ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 22000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/4AaKFvhjLqtMt3FTErqNwRvIb6UeZWhx44oil7tT.jpg?v=1796648740"
+      },
+      "after": {
+        "nowPrice": 22000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/4AaKFvhjLqtMt3FTErqNwRvIb6UeZWhx44oil7tT.jpg?v=1796648740"
+      }
+    },
+    {
+      "id": "PKM-9015758094656",
+      "name": "ナタネ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 22000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/IsAP9VYjTwlBa34UO4jAM2njy5AFfh6rlNGthqW7.jpg?v=1796648401"
+      },
+      "after": {
+        "nowPrice": 22000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/IsAP9VYjTwlBa34UO4jAM2njy5AFfh6rlNGthqW7.jpg?v=1796648401"
+      }
+    },
+    {
       "id": "PKM-9015917510976",
       "name": "フシギバナ&ツタージャGX:SA",
       "ok": true,
@@ -7055,24 +7055,6 @@
         "nowPrice": 22000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr066064sm11a-2-5855552.jpg?v=1784215687"
-      }
-    },
-    {
-      "id": "PKM-15598874263872",
-      "name": "リーフィアV:SA",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 20000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/VFxcNb1VA4MkJCCfnLga5qB7ZCbl13kjy01tlX6w.jpg?v=1796648301"
-      },
-      "after": {
-        "nowPrice": 19000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/VFxcNb1VA4MkJCCfnLga5qB7ZCbl13kjy01tlX6w.jpg?v=1796648301"
       }
     },
     {
@@ -7166,21 +7148,21 @@
       }
     },
     {
-      "id": "PKM-9015868490048",
-      "name": "ヤドン&コダックGX",
+      "id": "PKM-15598874263872",
+      "name": "リーフィアV:SA",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 17000,
+        "nowPrice": 19000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr095094sm11-2-9640538.jpg?v=1784216593"
+        "image": "https://www.hareruya2.com/cdn/shop/files/VFxcNb1VA4MkJCCfnLga5qB7ZCbl13kjy01tlX6w.jpg?v=1796648301"
       },
       "after": {
-        "nowPrice": 17000,
+        "nowPrice": 19000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr095094sm11-2-9640538.jpg?v=1784216593"
+        "image": "https://www.hareruya2.com/cdn/shop/files/VFxcNb1VA4MkJCCfnLga5qB7ZCbl13kjy01tlX6w.jpg?v=1796648301"
       }
     },
     {
@@ -7188,7 +7170,7 @@
       "name": "チェレン",
       "ok": true,
       "successfulSources": 1,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 19000,
@@ -7198,7 +7180,7 @@
       "after": {
         "nowPrice": 19000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr063059bw6-l-3962219.jpg?v=1796372706"
+        "image": "https://www.hareruya2.com/cdn/shop/files/va4V06b8HSdGtVuzKOBwrCAyjEQzH0r4WJxsuSHT.jpg?v=1796649368"
       }
     },
     {
@@ -7256,14 +7238,50 @@
       }
     },
     {
+      "id": "PKM-9016051859776",
+      "name": "デデンネGX:SA",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 19000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr175173sm12a-2-8434490.jpg?v=1784214191"
+      },
+      "after": {
+        "nowPrice": 19000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr175173sm12a-2-8434490.jpg?v=1784214191"
+      }
+    },
+    {
+      "id": "PKM-9015847223616",
+      "name": "レシラム&リザードンGX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 18000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr096095sm10-2-1702956.jpg?v=1784218389"
+      },
+      "after": {
+        "nowPrice": 18000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr096095sm10-2-1702956.jpg?v=1784218389"
+      }
+    },
+    {
       "id": "PKM-15598874231104",
       "name": "ゼラオラV:SA",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 18000,
+        "nowPrice": 17000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/ynYOBvYoXXjcL0relB5f80OoMomIyICkxKKJhGum.jpg?v=1796648381"
       },
@@ -7271,6 +7289,60 @@
         "nowPrice": 17000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/ynYOBvYoXXjcL0relB5f80OoMomIyICkxKKJhGum.jpg?v=1796648381"
+      }
+    },
+    {
+      "id": "PKM-9015744987456",
+      "name": "TVレポーター",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 17000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/tvsr074066sm6b-2-4348048.jpg?v=1784224089"
+      },
+      "after": {
+        "nowPrice": 17000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/tvsr074066sm6b-2-4348048.jpg?v=1784224089"
+      }
+    },
+    {
+      "id": "PKM-9015758750016",
+      "name": "マーズ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 17000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr072066sm5s-2-9684627.jpg?v=1784223008"
+      },
+      "after": {
+        "nowPrice": 17000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr072066sm5s-2-9684627.jpg?v=1784223008"
+      }
+    },
+    {
+      "id": "PKM-9015868490048",
+      "name": "ヤドン&コダックGX",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 17000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr095094sm11-2-9640538.jpg?v=1784216593"
+      },
+      "after": {
+        "nowPrice": 17000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr095094sm11-2-9640538.jpg?v=1784216593"
       }
     },
     {
@@ -7314,89 +7386,17 @@
       "name": "ミツル",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 16000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/sr089078xy6-8111581.jpg?v=1796372228"
+        "image": "https://www.hareruya2.com/cdn/shop/files/BNE4GO12nCFSqfdBm5pWYnjrXYrHzMAfQWH1Giqk.jpg?v=1796648331"
       },
       "after": {
         "nowPrice": 16000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/BNE4GO12nCFSqfdBm5pWYnjrXYrHzMAfQWH1Giqk.jpg?v=1796648331"
-      }
-    },
-    {
-      "id": "PKM-9015847223616",
-      "name": "レシラム&リザードンGX",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 18000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr096095sm10-2-1702956.jpg?v=1784218389"
-      },
-      "after": {
-        "nowPrice": 18000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr096095sm10-2-1702956.jpg?v=1784218389"
-      }
-    },
-    {
-      "id": "PKM-9016051859776",
-      "name": "デデンネGX:SA",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 19000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr175173sm12a-2-8434490.jpg?v=1784214191"
-      },
-      "after": {
-        "nowPrice": 19000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsasr175173sm12a-2-8434490.jpg?v=1784214191"
-      }
-    },
-    {
-      "id": "PKM-9015744987456",
-      "name": "TVレポーター",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 17000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/tvsr074066sm6b-2-4348048.jpg?v=1784224089"
-      },
-      "after": {
-        "nowPrice": 17000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/tvsr074066sm6b-2-4348048.jpg?v=1784224089"
-      }
-    },
-    {
-      "id": "PKM-9015758750016",
-      "name": "マーズ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 17000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr072066sm5s-2-9684627.jpg?v=1784223008"
-      },
-      "after": {
-        "nowPrice": 17000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr072066sm5s-2-9684627.jpg?v=1784223008"
       }
     },
     {
@@ -7415,6 +7415,24 @@
         "nowPrice": 16000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsr074072sm3p-2-5247475.jpg?v=1784225233"
+      }
+    },
+    {
+      "id": "PKM-9015757046080",
+      "name": "グズマ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 16000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr056051sm3n-2-2390801.jpg?v=1784223131"
+      },
+      "after": {
+        "nowPrice": 16000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr056051sm3n-2-2390801.jpg?v=1784223131"
       }
     },
     {
@@ -7478,12 +7496,12 @@
       "name": "ヘラクロスEX",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
         "nowPrice": 14000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/exsr097096xy3-7677739.jpg?v=1796372047"
+        "image": "https://www.hareruya2.com/cdn/shop/files/pTZhyY6aVsIGv75LPNQAqrCDDlFeXaG6axtNxeMD.jpg?v=1796649286"
       },
       "after": {
         "nowPrice": 14000,
@@ -7492,21 +7510,21 @@
       }
     },
     {
-      "id": "PKM-9015757046080",
-      "name": "グズマ",
+      "id": "PKM-9015694131520",
+      "name": "カプ・テテフGX",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 16000,
+        "nowPrice": 14000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr056051sm3n-2-2390801.jpg?v=1784223131"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052050sm2l-2-1989190.jpg?v=1784226130"
       },
       "after": {
-        "nowPrice": 16000,
+        "nowPrice": 14000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr056051sm3n-2-2390801.jpg?v=1784223131"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052050sm2l-2-1989190.jpg?v=1784226130"
       }
     },
     {
@@ -7530,24 +7548,6 @@
       }
     },
     {
-      "id": "PKM-9015812391232",
-      "name": "ミカン",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 13000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/of51ASk7IKtdLinzKBSvgmoAQ480egoH2dm8NiZ0.jpg?v=1796648514"
-      },
-      "after": {
-        "nowPrice": 13000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/of51ASk7IKtdLinzKBSvgmoAQ480egoH2dm8NiZ0.jpg?v=1796648514"
-      }
-    },
-    {
       "id": "PKM-9015837196608",
       "name": "ラティアス&ラティオスGX",
       "ok": true,
@@ -7566,39 +7566,21 @@
       }
     },
     {
-      "id": "PKM-9015694131520",
-      "name": "カプ・テテフGX",
+      "id": "PKM-9015812391232",
+      "name": "ミカン",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 14000,
+        "nowPrice": 13000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052050sm2l-2-1989190.jpg?v=1784226130"
+        "image": "https://www.hareruya2.com/cdn/shop/files/of51ASk7IKtdLinzKBSvgmoAQ480egoH2dm8NiZ0.jpg?v=1796648514"
       },
       "after": {
-        "nowPrice": 14000,
+        "nowPrice": 13000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052050sm2l-2-1989190.jpg?v=1784226130"
-      }
-    },
-    {
-      "id": "PKM-9015837786432",
-      "name": "エリカのおもてなし",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr107095sm9-2-3731083.jpg?v=1784218869"
-      },
-      "after": {
-        "nowPrice": 12000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr107095sm9-2-3731083.jpg?v=1784218869"
+        "image": "https://www.hareruya2.com/cdn/shop/files/of51ASk7IKtdLinzKBSvgmoAQ480egoH2dm8NiZ0.jpg?v=1796648514"
       }
     },
     {
@@ -7764,6 +7746,24 @@
       }
     },
     {
+      "id": "PKM-9015837786432",
+      "name": "エリカのおもてなし",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 12000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr107095sm9-2-3731083.jpg?v=1784218869"
+      },
+      "after": {
+        "nowPrice": 12000,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr107095sm9-2-3731083.jpg?v=1784218869"
+      }
+    },
+    {
       "id": "PKM-9016028594496",
       "name": "シロナ&カトレア",
       "ok": true,
@@ -7926,24 +7926,6 @@
       }
     },
     {
-      "id": "PKM-15598871839040",
-      "name": "カトレア",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 9000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/gGhMz6o12sctd4E5pOAxX8TLBwR9dg6fvmPeVsel.jpg?v=1796648376"
-      },
-      "after": {
-        "nowPrice": 8900,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/gGhMz6o12sctd4E5pOAxX8TLBwR9dg6fvmPeVsel.jpg?v=1796648376"
-      }
-    },
-    {
       "id": "PKM-9015697080640",
       "name": "ソルガレオGX",
       "ok": true,
@@ -8002,10 +7984,10 @@
       "name": "クララ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 9400,
+        "nowPrice": 9000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/j7JGbmFpHcsCViQi0r2Sc74Eb1gD5rpbqluRLILZ.jpg?v=1796648466"
       },
@@ -8013,24 +7995,6 @@
         "nowPrice": 9000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/j7JGbmFpHcsCViQi0r2Sc74Eb1gD5rpbqluRLILZ.jpg?v=1796648466"
-      }
-    },
-    {
-      "id": "PKM-15599026045248",
-      "name": "レックウザV",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 9000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/DgKYaaSIBExfPigBsLMoh3vIFjaRbHt1qDiSgGPN.jpg?v=1796649266"
-      },
-      "after": {
-        "nowPrice": 8800,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/files/DgKYaaSIBExfPigBsLMoh3vIFjaRbHt1qDiSgGPN.jpg?v=1796649266"
       }
     },
     {
@@ -8178,6 +8142,24 @@
       }
     },
     {
+      "id": "PKM-15598871839040",
+      "name": "カトレア",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 8900,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/gGhMz6o12sctd4E5pOAxX8TLBwR9dg6fvmPeVsel.jpg?v=1796648376"
+      },
+      "after": {
+        "nowPrice": 8900,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/gGhMz6o12sctd4E5pOAxX8TLBwR9dg6fvmPeVsel.jpg?v=1796648376"
+      }
+    },
+    {
       "id": "PKM-9015796891968",
       "name": "グレイシアGX",
       "ok": true,
@@ -8193,6 +8175,24 @@
         "nowPrice": 8900,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsr067066sm5m-2-2675104.jpg?v=1784221514"
+      }
+    },
+    {
+      "id": "PKM-15599026045248",
+      "name": "レックウザV",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 8800,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/DgKYaaSIBExfPigBsLMoh3vIFjaRbHt1qDiSgGPN.jpg?v=1796649266"
+      },
+      "after": {
+        "nowPrice": 8800,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/files/DgKYaaSIBExfPigBsLMoh3vIFjaRbHt1qDiSgGPN.jpg?v=1796649266"
       }
     },
     {
@@ -8257,13 +8257,13 @@
       "changed": true,
       "notes": [],
       "before": {
-        "nowPrice": 8200,
+        "nowPrice": 8100,
         "buyPrice": 6100,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsasr112100s9-2-9337984.jpg?v=1784202612"
       },
       "after": {
         "nowPrice": 8100,
-        "buyPrice": 6100,
+        "buyPrice": 6200,
         "image": "https://www.hareruya2.com/cdn/shop/products/vsasr112100s9-2-9337984.jpg?v=1784202612"
       }
     },
@@ -8283,24 +8283,6 @@
         "nowPrice": 8000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/sr065060sm1m-2-7136435.jpg?v=1784226131"
-      }
-    },
-    {
-      "id": "PKM-9015697342784",
-      "name": "イリマ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 7500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr065060sm1s-2-5950579.jpg?v=1784226010"
-      },
-      "after": {
-        "nowPrice": 7500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr065060sm1s-2-5950579.jpg?v=1784226010"
       }
     },
     {
@@ -8340,21 +8322,21 @@
       }
     },
     {
-      "id": "PKM-9015788962112",
-      "name": "ルスワール",
+      "id": "PKM-9015786438976",
+      "name": "グズマ",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 7500,
+        "nowPrice": 8000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr159150sm8b-2-1277675.jpg?v=1784221691"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr152150sm8b-2-2174928.jpg?v=1784221992"
       },
       "after": {
-        "nowPrice": 7500,
+        "nowPrice": 8000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr159150sm8b-2-1277675.jpg?v=1784221691"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr152150sm8b-2-2174928.jpg?v=1784221992"
       }
     },
     {
@@ -8394,8 +8376,8 @@
       }
     },
     {
-      "id": "PKM-9016210653504",
-      "name": "ヨシダ警部補",
+      "id": "PKM-9015688823104",
+      "name": "カプ・レヒレGX",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
@@ -8403,12 +8385,30 @@
       "before": {
         "nowPrice": 7500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr025024smp2-2-5376113.jpg?v=1784213047"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052049sm2p-2-5628632.jpg?v=1784226193"
       },
       "after": {
         "nowPrice": 7500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr025024smp2-2-5376113.jpg?v=1784213047"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052049sm2p-2-5628632.jpg?v=1784226193"
+      }
+    },
+    {
+      "id": "PKM-9015697342784",
+      "name": "イリマ",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 7500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr065060sm1s-2-5950579.jpg?v=1784226010"
+      },
+      "after": {
+        "nowPrice": 7500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr065060sm1s-2-5950579.jpg?v=1784226010"
       }
     },
     {
@@ -8430,21 +8430,21 @@
       }
     },
     {
-      "id": "PKM-9015786438976",
-      "name": "グズマ",
+      "id": "PKM-9015788962112",
+      "name": "ルスワール",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 8000,
+        "nowPrice": 7500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr152150sm8b-2-2174928.jpg?v=1784221992"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr159150sm8b-2-1277675.jpg?v=1784221691"
       },
       "after": {
-        "nowPrice": 8000,
+        "nowPrice": 7500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr152150sm8b-2-2174928.jpg?v=1784221992"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr159150sm8b-2-1277675.jpg?v=1784221691"
       }
     },
     {
@@ -8499,6 +8499,24 @@
         "nowPrice": 7500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsr059054sm10a-2-5289001.jpg?v=1784213831"
+      }
+    },
+    {
+      "id": "PKM-9016210653504",
+      "name": "ヨシダ警部補",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 7500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr025024smp2-2-5376113.jpg?v=1784213047"
+      },
+      "after": {
+        "nowPrice": 7500,
+        "buyPrice": null,
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr025024smp2-2-5376113.jpg?v=1784213047"
       }
     },
     {
@@ -8612,21 +8630,21 @@
       }
     },
     {
-      "id": "PKM-9015688823104",
-      "name": "カプ・レヒレGX",
+      "id": "PKM-9015692132672",
+      "name": "ルナアーラGX",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 7000,
+        "nowPrice": 6500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052049sm2p-2-5628632.jpg?v=1784226193"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr062060sm1m-2-4483267.jpg?v=1784226132"
       },
       "after": {
-        "nowPrice": 7500,
+        "nowPrice": 6500,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr052049sm2p-2-5628632.jpg?v=1784226193"
+        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr062060sm1m-2-4483267.jpg?v=1784226132"
       }
     },
     {
@@ -8663,24 +8681,6 @@
         "nowPrice": 6500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/gxsr054053sm6a-2-9371051.jpg?v=1784223792"
-      }
-    },
-    {
-      "id": "PKM-9015692132672",
-      "name": "ルナアーラGX",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": false,
-      "notes": [],
-      "before": {
-        "nowPrice": 6500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr062060sm1m-2-4483267.jpg?v=1784226132"
-      },
-      "after": {
-        "nowPrice": 6500,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/gxsr062060sm1m-2-4483267.jpg?v=1784226132"
       }
     },
     {
@@ -8774,14 +8774,32 @@
       }
     },
     {
+      "id": "PKM-9015774478656",
+      "name": "ジャッジマン",
+      "ok": true,
+      "successfulSources": 1,
+      "changed": false,
+      "notes": [],
+      "before": {
+        "nowPrice": 5500,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/products/sr066060sm7a-2-3987605.jpg?v=1784222425"
+      },
+      "after": {
+        "nowPrice": 5500,
+        "buyPrice": null,
+        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/products/sr066060sm7a-2-3987605.jpg?v=1784222425"
+      }
+    },
+    {
       "id": "PKM-9015787192640",
       "name": "マツリカ",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 5800,
+        "nowPrice": 5500,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/products/sr056050sm7b-2-2357523.jpg?v=1784221990"
       },
@@ -8864,24 +8882,6 @@
       }
     },
     {
-      "id": "PKM-9015789125952",
-      "name": "ラニュイ",
-      "ok": true,
-      "successfulSources": 1,
-      "changed": true,
-      "notes": [],
-      "before": {
-        "nowPrice": 5300,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr160150sm8b-2-6607218.jpg?v=1784221690"
-      },
-      "after": {
-        "nowPrice": 5000,
-        "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr160150sm8b-2-6607218.jpg?v=1784221690"
-      }
-    },
-    {
       "id": "PKM-9015688462656",
       "name": "エンニュートGX",
       "ok": true,
@@ -8954,8 +8954,8 @@
       }
     },
     {
-      "id": "PKM-9015774478656",
-      "name": "ジャッジマン",
+      "id": "PKM-9015789125952",
+      "name": "ラニュイ",
       "ok": true,
       "successfulSources": 1,
       "changed": false,
@@ -8963,12 +8963,12 @@
       "before": {
         "nowPrice": 5000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr066060sm7a-2-3987605.jpg?v=1784222425"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr160150sm8b-2-6607218.jpg?v=1784221690"
       },
       "after": {
         "nowPrice": 5000,
         "buyPrice": null,
-        "image": "https://www.hareruya2.com/cdn/shop/products/sr066060sm7a-2-3987605.jpg?v=1784222425"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr160150sm8b-2-6607218.jpg?v=1784221690"
       }
     },
     {

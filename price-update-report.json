@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "total": 500,
   "successfulCards": 490,
-  "changedCards": 1,
+  "changedCards": 0,
   "failedCards": 10,
   "report": [
     {
@@ -1144,10 +1144,10 @@
       "name": "グソクムシャex",
       "ok": true,
       "successfulSources": 2,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 3000,
+        "nowPrice": 2800,
         "buyPrice": 2000,
         "image": "https://www.hareruya2.com/cdn/shop/products/exsar088066sv4k-2-8938638.jpg?v=1784188690"
       },

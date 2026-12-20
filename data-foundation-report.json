@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:07:59.947Z",
+  "generated_at": "2026-12-20T17:11:30.050Z",
   "sites": [
     {
       "gameId": "pokemon-card-game",
       "cards": 500,
       "products": 500,
       "prices": 1000,
-      "observedAt": "2026-12-20"
+      "observedAt": "2026-12-21"
     },
     {
       "gameId": "one-piece-card-game",
       "cards": 500,
       "products": 500,
       "prices": 1000,
-      "observedAt": "2026-12-20"
+      "observedAt": "2026-12-21"
     }
   ]
 }

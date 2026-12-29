@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "total": 500,
   "successfulCards": 491,
-  "changedCards": 1,
+  "changedCards": 2,
   "failedCards": 9,
   "report": [
     {
@@ -244,7 +244,7 @@
       "name": "メガダークライex",
       "ok": true,
       "successfulSources": 1,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 15000,
@@ -252,7 +252,7 @@
         "image": "https://www.hareruya2.com/cdn/shop/files/nQYTtfltTqmn1z4khCVXq1IxRJjph3tiQiSV2MjW.webp?v=1796265264"
       },
       "after": {
-        "nowPrice": 15000,
+        "nowPrice": 14000,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/nQYTtfltTqmn1z4khCVXq1IxRJjph3tiQiSV2MjW.webp?v=1796265264"
       }
@@ -946,10 +946,10 @@
       "name": "メガアブソルZex",
       "ok": true,
       "successfulSources": 1,
-      "changed": true,
+      "changed": false,
       "notes": [],
       "before": {
-        "nowPrice": 4500,
+        "nowPrice": 4800,
         "buyPrice": null,
         "image": "https://www.hareruya2.com/cdn/shop/files/GbBcLo7N1TwFPo6AWBGke5WGIcKwWwDxnzjoQn1p.webp?v=1796264680"
       },
@@ -8866,7 +8866,7 @@
       "name": "ジャッジマン",
       "ok": true,
       "successfulSources": 1,
-      "changed": false,
+      "changed": true,
       "notes": [],
       "before": {
         "nowPrice": 5000,
@@ -8876,7 +8876,7 @@
       "after": {
         "nowPrice": 5000,
         "buyPrice": null,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/products/sr066060sm7a-2-3987605.jpg?v=1784222425"
+        "image": "https://www.hareruya2.com/cdn/shop/products/sr066060sm7a-2-3987605.jpg?v=1784222425"
       }
     },
     {

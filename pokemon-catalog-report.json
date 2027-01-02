@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T23:29:38.818Z",
+  "generatedAt": "2027-01-02T00:51:47.830Z",
   "requested": 500,
   "fetchedProducts": 6000,
-  "validCards": 4761,
+  "validCards": 4731,
   "selected": 500,
   "retainedBuyLinks": 119,
   "source": "https://www.hareruya2.com/products.json"
